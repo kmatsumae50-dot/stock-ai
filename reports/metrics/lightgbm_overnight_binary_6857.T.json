@@ -1,55 +1,55 @@
 {
   "metrics": {
-    "accuracy": 0.5682182985553772,
-    "f1": 0.6918671248568156,
-    "auc": 0.5241475186234393,
+    "accuracy": 0.5698234349919743,
+    "f1": 0.6318681318681318,
+    "auc": 0.5633511698667506,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5004,
+      "max_p": 0.4935,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（陰線・下落警戒）"
+      "historical_win_rate": 0.472,
+      "description": "実績ギャップアップ率 47.2%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5004,
-      "max_p": 0.5045,
+      "min_p": 0.4935,
+      "max_p": 0.5024,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.5,
-      "description": "実績ギャップアップ率 50.0%（弱気）"
+      "historical_win_rate": 0.5645,
+      "description": "実績ギャップアップ率 56.5%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5045,
-      "max_p": 0.5066,
+      "min_p": 0.5025,
+      "max_p": 0.5094,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（中立・推移注視）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5066,
-      "max_p": 0.509,
+      "min_p": 0.5094,
+      "max_p": 0.5176,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.5,
-      "description": "実績ギャップアップ率 50.0%（堅調）"
+      "historical_win_rate": 0.4758,
+      "description": "実績ギャップアップ率 47.6%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.509,
+      "min_p": 0.5177,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（最高勝率群）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,44 +131,44 @@
   ],
   "top_features": [
     {
-      "feature": "bb_squeeze",
-      "importance": 3.0
-    },
-    {
       "feature": "n225_return_1d",
-      "importance": 3.0
-    },
-    {
-      "feature": "intraday_return",
-      "importance": 2.0
+      "importance": 8.0
     },
     {
       "feature": "high_low_range",
-      "importance": 2.0
+      "importance": 7.0
     },
     {
-      "feature": "chan_ou_halflife_20d",
-      "importance": 2.0
+      "feature": "bb_squeeze",
+      "importance": 5.0
     },
     {
-      "feature": "close_vs_ma_75",
-      "importance": 1.0
+      "feature": "nvda_return_1d",
+      "importance": 5.0
     },
     {
-      "feature": "macd_signal",
-      "importance": 1.0
+      "feature": "abnormal_volume_z_20d",
+      "importance": 5.0
     },
     {
-      "feature": "sector_relative_strength",
-      "importance": 1.0
+      "feature": "close_vs_ma_25",
+      "importance": 4.0
     },
     {
       "feature": "sector_mean_return",
-      "importance": 1.0
+      "importance": 4.0
     },
     {
-      "feature": "usdjpy_return_1d",
-      "importance": 1.0
+      "feature": "sox_return_1d",
+      "importance": 4.0
+    },
+    {
+      "feature": "vix_return_1d",
+      "importance": 4.0
+    },
+    {
+      "feature": "macro_sox_relative_return",
+      "importance": 4.0
     }
   ]
 }
