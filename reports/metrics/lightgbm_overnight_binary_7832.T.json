@@ -1,46 +1,46 @@
 {
   "metrics": {
-    "accuracy": 0.48635634028892455,
-    "f1": 0.3191489361702128,
-    "auc": 0.4830983593041471,
+    "accuracy": 0.47030497592295345,
+    "f1": 0.19902912621359223,
+    "auc": 0.44317221477893437,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4924,
+      "max_p": 0.4927,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（陰線・下落警戒）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4924,
-      "max_p": 0.4978,
+      "min_p": 0.4929,
+      "max_p": 0.4955,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.5403,
-      "description": "実績ギャップアップ率 54.0%（弱気）"
+      "historical_win_rate": 0.5484,
+      "description": "実績ギャップアップ率 54.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4978,
-      "max_p": 0.4982,
+      "min_p": 0.4955,
+      "max_p": 0.4988,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（中立・推移注視）"
+      "historical_win_rate": 0.568,
+      "description": "実績ギャップアップ率 56.8%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4992,
+      "min_p": 0.4988,
       "max_p": 0.5026,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.5,
-      "description": "実績ギャップアップ率 50.0%（堅調）"
+      "historical_win_rate": 0.4274,
+      "description": "実績ギャップアップ率 42.7%（堅調）"
     },
     {
       "quantile": "Q5",
@@ -131,19 +131,15 @@
   ],
   "top_features": [
     {
-      "feature": "usdjpy_close_vs_ma_25",
-      "importance": 3.0
-    },
-    {
-      "feature": "afml_fracdiff_zscore_20",
-      "importance": 3.0
-    },
-    {
       "feature": "volatility_20",
+      "importance": 3.0
+    },
+    {
+      "feature": "usdjpy_close_vs_ma_25",
       "importance": 2.0
     },
     {
-      "feature": "sox_return_1d",
+      "feature": "tesla_return_1d",
       "importance": 2.0
     },
     {
@@ -168,6 +164,10 @@
     },
     {
       "feature": "close_vs_ma_25",
+      "importance": 1.0
+    },
+    {
+      "feature": "volume_surge_5d",
       "importance": 1.0
     }
   ]

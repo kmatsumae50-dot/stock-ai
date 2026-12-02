@@ -2,32 +2,32 @@
   "metrics": {
     "accuracy": 0.48475120385232745,
     "f1": 0.652972972972973,
-    "auc": 0.5260516597553175,
+    "auc": 0.54100389923872,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5302,
+      "max_p": 0.5303,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.528,
-      "description": "実績ギャップアップ率 52.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5302,
-      "max_p": 0.5341,
+      "min_p": 0.5303,
+      "max_p": 0.5343,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.5484,
-      "description": "実績ギャップアップ率 54.8%（弱気）"
+      "historical_win_rate": 0.5403,
+      "description": "実績ギャップアップ率 54.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5341,
-      "max_p": 0.5345,
+      "min_p": 0.5343,
+      "max_p": 0.5343,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.52,
@@ -35,16 +35,16 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5345,
-      "max_p": 0.5391,
+      "min_p": 0.5343,
+      "max_p": 0.5387,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.4677,
-      "description": "実績ギャップアップ率 46.8%（堅調）"
+      "historical_win_rate": 0.4919,
+      "description": "実績ギャップアップ率 49.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5391,
+      "min_p": 0.5387,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -131,6 +131,10 @@
   ],
   "top_features": [
     {
+      "feature": "macd_signal",
+      "importance": 2.0
+    },
+    {
       "feature": "n225_return_1d",
       "importance": 2.0
     },
@@ -151,10 +155,6 @@
       "importance": 2.0
     },
     {
-      "feature": "intraday_return",
-      "importance": 1.0
-    },
-    {
       "feature": "return_1d",
       "importance": 1.0
     },
@@ -167,7 +167,7 @@
       "importance": 1.0
     },
     {
-      "feature": "volume_change_1d",
+      "feature": "rsi_14",
       "importance": 1.0
     }
   ]

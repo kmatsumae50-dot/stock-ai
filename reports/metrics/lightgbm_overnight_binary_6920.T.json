@@ -1,8 +1,8 @@
 {
   "metrics": {
-    "accuracy": 0.5307443365695793,
-    "f1": 0.6651270207852193,
-    "auc": 0.5076061816652649,
+    "accuracy": 0.5453074433656958,
+    "f1": 0.6860335195530727,
+    "auc": 0.4903122371740958,
     "rows": 618
   },
   "quantile_cutoffs": [
@@ -12,31 +12,31 @@
       "max_p": 0.5019,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5081,
-      "description": "実績ギャップアップ率 50.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.4435,
+      "description": "実績ギャップアップ率 44.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5021,
-      "max_p": 0.5049,
+      "min_p": 0.5019,
+      "max_p": 0.5057,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.3902,
-      "description": "実績ギャップアップ率 39.0%（弱気）"
+      "historical_win_rate": 0.4878,
+      "description": "実績ギャップアップ率 48.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5049,
-      "max_p": 0.5088,
+      "min_p": 0.5057,
+      "max_p": 0.5103,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.561,
-      "description": "実績ギャップアップ率 56.1%（中立・推移注視）"
+      "historical_win_rate": 0.5366,
+      "description": "実績ギャップアップ率 53.7%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5088,
-      "max_p": 0.5133,
+      "min_p": 0.5103,
+      "max_p": 0.5124,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.5285,
@@ -44,12 +44,12 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5133,
+      "min_p": 0.5124,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.5726,
-      "description": "実績ギャップアップ率 57.3%（最高勝率群）"
+      "historical_win_rate": 0.5645,
+      "description": "実績ギャップアップ率 56.5%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,10 +135,6 @@
       "importance": 5.0
     },
     {
-      "feature": "usdjpy_return_1d",
-      "importance": 4.0
-    },
-    {
       "feature": "macro_nvda_relative_return",
       "importance": 4.0
     },
@@ -148,6 +144,10 @@
     },
     {
       "feature": "sector_volatility",
+      "importance": 3.0
+    },
+    {
+      "feature": "usdjpy_return_1d",
       "importance": 3.0
     },
     {
