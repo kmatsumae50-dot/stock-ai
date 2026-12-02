@@ -11683,11 +11683,11 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6861.T",
-              "6762.T",
-              "8053.T",
-              "8002.T"
+              "6758.T",
+              "8031.T",
+              "7201.T",
+              "4502.T",
+              "6146.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
@@ -23386,10 +23386,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
@@ -37271,10 +37268,12 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6762.T"
+              "7201.T"
             ],
-            "short_picks": [],
+            "short_picks": [
+              "3382.T",
+              "5802.T"
+            ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
@@ -62846,10 +62845,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "intraday_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
@@ -77151,11 +77147,11 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6861.T",
-              "6762.T",
-              "8053.T",
-              "8002.T"
+              "6758.T",
+              "8031.T",
+              "7201.T",
+              "4502.T",
+              "6146.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
@@ -88854,10 +88850,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
@@ -102739,10 +102732,12 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6762.T"
+              "7201.T"
             ],
-            "short_picks": [],
+            "short_picks": [
+              "3382.T",
+              "5802.T"
+            ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
@@ -128314,10 +128309,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "intraday_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
@@ -142619,11 +142611,11 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6861.T",
-              "6762.T",
-              "8053.T",
-              "8002.T"
+              "6758.T",
+              "8031.T",
+              "7201.T",
+              "4502.T",
+              "6146.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
@@ -154250,10 +154242,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
@@ -168135,10 +168124,12 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6762.T"
+              "7201.T"
             ],
-            "short_picks": [],
+            "short_picks": [
+              "3382.T",
+              "5802.T"
+            ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
@@ -193638,10 +193629,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T",
-              "6762.T"
-            ],
+            "long_picks": [],
             "intraday_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
@@ -207943,11 +207931,11 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6861.T",
-              "6762.T",
-              "8053.T",
-              "8002.T"
+              "6758.T",
+              "8031.T",
+              "7201.T",
+              "4502.T",
+              "6146.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
@@ -219446,9 +219434,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T"
-            ],
+            "long_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
@@ -233330,10 +233316,12 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6762.T"
+              "7201.T"
             ],
-            "short_picks": [],
+            "short_picks": [
+              "3382.T",
+              "5802.T"
+            ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
@@ -258705,9 +258693,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T"
-            ],
+            "long_picks": [],
             "intraday_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
@@ -273009,11 +272995,11 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6861.T",
-              "6762.T",
-              "8053.T",
-              "8002.T"
+              "6758.T",
+              "8031.T",
+              "7201.T",
+              "4502.T",
+              "6146.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
@@ -284402,9 +284388,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T"
-            ],
+            "long_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
@@ -298286,10 +298270,12 @@
           {
             "date": "2026-12-02",
             "long_picks": [
-              "8766.T",
-              "6762.T"
+              "7201.T"
             ],
-            "short_picks": [],
+            "short_picks": [
+              "3382.T",
+              "5802.T"
+            ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
@@ -323551,9 +323537,7 @@
           },
           {
             "date": "2026-12-02",
-            "long_picks": [
-              "8766.T"
-            ],
+            "long_picks": [],
             "intraday_picks": [],
             "short_picks": [],
             "gross_return": 0.0,
@@ -326323,31 +326307,31 @@
     "strategies": {
       "q5_equal_weight": {
         "long_picks": [
-          "8766.T",
-          "6861.T",
-          "6762.T",
-          "8053.T",
-          "8002.T"
+          "6758.T",
+          "8031.T",
+          "7201.T",
+          "4502.T",
+          "6146.T"
         ],
         "intraday_picks": [],
         "short_picks": [],
         "equity": 778736.3012845323
       },
       "elite_top2_long": {
-        "long_picks": [
-          "8766.T"
-        ],
+        "long_picks": [],
         "intraday_picks": [],
         "short_picks": [],
         "equity": 1128413.1694678627
       },
       "long_short_spread": {
         "long_picks": [
-          "8766.T",
-          "6762.T"
+          "7201.T"
         ],
         "intraday_picks": [],
-        "short_picks": [],
+        "short_picks": [
+          "3382.T",
+          "5802.T"
+        ],
         "equity": 377723.60228584666
       },
       "intraday_top1_long": {
@@ -326357,9 +326341,7 @@
         "equity": 1226063.9651739981
       },
       "dual_shift_compound": {
-        "long_picks": [
-          "8766.T"
-        ],
+        "long_picks": [],
         "intraday_picks": [],
         "short_picks": [],
         "equity": 1339115.343496933
