@@ -2,7 +2,7 @@
   "metrics": {
     "accuracy": 0.4751203852327448,
     "f1": 0.6441784548422198,
-    "auc": 0.5238811058765187,
+    "auc": 0.5224192081990248,
     "rows": 623
   },
   "quantile_cutoffs": [
@@ -21,8 +21,8 @@
       "max_p": 0.5273,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.4839,
-      "description": "実績ギャップアップ率 48.4%（弱気）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（弱気）"
     },
     {
       "quantile": "Q3",
@@ -30,8 +30,8 @@
       "max_p": 0.53,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.456,
-      "description": "実績ギャップアップ率 45.6%（中立・推移注視）"
+      "historical_win_rate": 0.4597,
+      "description": "実績ギャップアップ率 46.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
@@ -39,8 +39,8 @@
       "max_p": 0.5343,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.3952,
-      "description": "実績ギャップアップ率 39.5%（堅調）"
+      "historical_win_rate": 0.4,
+      "description": "実績ギャップアップ率 40.0%（堅調）"
     },
     {
       "quantile": "Q5",
