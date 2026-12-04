@@ -2,49 +2,49 @@
   "metrics": {
     "accuracy": 0.45425361155698235,
     "f1": 0.0,
-    "auc": 0.5043026397838288,
+    "auc": 0.515033257119102,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4737,
+      "max_p": 0.4739,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.592,
+      "description": "実績ギャップアップ率 59.2%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4737,
-      "max_p": 0.4791,
+      "min_p": 0.4739,
+      "max_p": 0.4798,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（弱気）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4791,
-      "max_p": 0.48,
+      "min_p": 0.4798,
+      "max_p": 0.4801,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5565,
-      "description": "実績ギャップアップ率 55.6%（中立・推移注視）"
+      "historical_win_rate": 0.5806,
+      "description": "実績ギャップアップ率 58.1%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.48,
-      "max_p": 0.4851,
+      "min_p": 0.4801,
+      "max_p": 0.4856,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（堅調）"
+      "historical_win_rate": 0.472,
+      "description": "実績ギャップアップ率 47.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4851,
+      "min_p": 0.4856,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -131,7 +131,7 @@
   ],
   "top_features": [
     {
-      "feature": "vol_adjusted_momentum_5d",
+      "feature": "sector_volatility",
       "importance": 3.0
     },
     {
@@ -139,7 +139,11 @@
       "importance": 3.0
     },
     {
-      "feature": "sector_volatility",
+      "feature": "vol_adjusted_momentum_5d",
+      "importance": 2.0
+    },
+    {
+      "feature": "usdjpy_close_vs_ma_25",
       "importance": 2.0
     },
     {
@@ -151,15 +155,11 @@
       "importance": 2.0
     },
     {
-      "feature": "afml_fracdiff_zscore_20",
-      "importance": 2.0
-    },
-    {
       "feature": "chan_kalman_slope",
       "importance": 2.0
     },
     {
-      "feature": "volume_change_1d",
+      "feature": "close_vs_ma_75",
       "importance": 1.0
     },
     {
@@ -167,7 +167,7 @@
       "importance": 1.0
     },
     {
-      "feature": "sector_relative_return",
+      "feature": "intraday_range_ratio",
       "importance": 1.0
     }
   ]

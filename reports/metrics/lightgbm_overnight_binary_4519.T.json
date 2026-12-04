@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.5120385232744783,
-    "f1": 0.5016393442622951,
-    "auc": 0.5116492443454774,
+    "accuracy": 0.521669341894061,
+    "f1": 0.5049833887043189,
+    "auc": 0.5045973693976004,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4954,
+      "max_p": 0.4949,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.424,
@@ -17,34 +17,34 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4954,
-      "max_p": 0.4988,
+      "min_p": 0.4949,
+      "max_p": 0.4987,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（弱気）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4988,
-      "max_p": 0.5021,
+      "min_p": 0.4994,
+      "max_p": 0.5006,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4113,
-      "description": "実績ギャップアップ率 41.1%（中立・推移注視）"
+      "historical_win_rate": 0.4355,
+      "description": "実績ギャップアップ率 43.5%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5021,
-      "max_p": 0.5063,
+      "min_p": 0.5006,
+      "max_p": 0.5061,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5063,
+      "min_p": 0.5061,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -135,6 +135,10 @@
       "importance": 2.0
     },
     {
+      "feature": "ml4at_alpha_44",
+      "importance": 2.0
+    },
+    {
       "feature": "chan_hurst_20d",
       "importance": 2.0
     },
@@ -147,11 +151,11 @@
       "importance": 2.0
     },
     {
-      "feature": "close_location_value",
+      "feature": "intraday_return",
       "importance": 1.0
     },
     {
-      "feature": "intraday_return",
+      "feature": "return_1d",
       "importance": 1.0
     },
     {
@@ -163,11 +167,7 @@
       "importance": 1.0
     },
     {
-      "feature": "volume_change_1d",
-      "importance": 1.0
-    },
-    {
-      "feature": "macd_hist",
+      "feature": "volume_surge_5d",
       "importance": 1.0
     }
   ]
