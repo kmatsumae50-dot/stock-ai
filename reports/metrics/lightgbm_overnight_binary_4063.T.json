@@ -1,24 +1,24 @@
 {
   "metrics": {
-    "accuracy": 0.5184590690208668,
-    "f1": 0.6828752642706131,
-    "auc": 0.49535603715170284,
+    "accuracy": 0.5200642054574639,
+    "f1": 0.6842661034846885,
+    "auc": 0.49993290391841116,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5169,
+      "max_p": 0.5157,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.568,
+      "description": "実績ギャップアップ率 56.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5169,
-      "max_p": 0.5184,
+      "min_p": 0.5157,
+      "max_p": 0.5204,
       "label": "弱気帯",
       "direction": "down",
       "historical_win_rate": 0.568,
@@ -26,17 +26,17 @@
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5184,
-      "max_p": 0.5198,
+      "min_p": 0.5204,
+      "max_p": 0.521,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5323,
-      "description": "実績ギャップアップ率 53.2%（中立・推移注視）"
+      "historical_win_rate": 0.5081,
+      "description": "実績ギャップアップ率 50.8%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5198,
-      "max_p": 0.5252,
+      "min_p": 0.521,
+      "max_p": 0.5251,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.504,
@@ -44,7 +44,7 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5252,
+      "min_p": 0.5251,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -135,20 +135,20 @@
       "importance": 3.0
     },
     {
-      "feature": "volatility_20",
-      "importance": 3.0
-    },
-    {
-      "feature": "usdjpy_close_vs_ma_25",
-      "importance": 3.0
-    },
-    {
       "feature": "macro_nvda_relative_return",
       "importance": 3.0
     },
     {
-      "feature": "intraday_return",
-      "importance": 1.0
+      "feature": "afml_fracdiff_vol_d04",
+      "importance": 2.0
+    },
+    {
+      "feature": "ml4at_alpha_44",
+      "importance": 2.0
+    },
+    {
+      "feature": "chan_ou_halflife_20d",
+      "importance": 2.0
     },
     {
       "feature": "return_1d",
@@ -163,11 +163,11 @@
       "importance": 1.0
     },
     {
-      "feature": "macd_hist",
+      "feature": "volatility_20",
       "importance": 1.0
     },
     {
-      "feature": "bb_percent_b",
+      "feature": "sector_relative_return",
       "importance": 1.0
     }
   ]

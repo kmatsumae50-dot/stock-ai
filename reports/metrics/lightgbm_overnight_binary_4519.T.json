@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.521669341894061,
-    "f1": 0.5049833887043189,
-    "auc": 0.5045973693976004,
+    "accuracy": 0.5120385232744783,
+    "f1": 0.5096774193548387,
+    "auc": 0.49000536071421213,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4949,
+      "max_p": 0.4954,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.424,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4949,
-      "max_p": 0.4987,
+      "min_p": 0.4954,
+      "max_p": 0.4989,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.48,
-      "description": "実績ギャップアップ率 48.0%（弱気）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4994,
-      "max_p": 0.5006,
+      "min_p": 0.4989,
+      "max_p": 0.5005,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4355,
-      "description": "実績ギャップアップ率 43.5%（中立・推移注視）"
+      "historical_win_rate": 0.4274,
+      "description": "実績ギャップアップ率 42.7%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5006,
-      "max_p": 0.5061,
+      "min_p": 0.5005,
+      "max_p": 0.5032,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（堅調）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5061,
+      "min_p": 0.5039,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（最高勝率群）"
+      "historical_win_rate": 0.528,
+      "description": "実績ギャップアップ率 52.8%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,10 +135,6 @@
       "importance": 2.0
     },
     {
-      "feature": "ml4at_alpha_44",
-      "importance": 2.0
-    },
-    {
       "feature": "chan_hurst_20d",
       "importance": 2.0
     },
@@ -151,11 +147,11 @@
       "importance": 2.0
     },
     {
-      "feature": "intraday_return",
+      "feature": "close_location_value",
       "importance": 1.0
     },
     {
-      "feature": "return_1d",
+      "feature": "intraday_return",
       "importance": 1.0
     },
     {
@@ -164,6 +160,10 @@
     },
     {
       "feature": "close_position",
+      "importance": 1.0
+    },
+    {
+      "feature": "close_vs_ma_25",
       "importance": 1.0
     },
     {
