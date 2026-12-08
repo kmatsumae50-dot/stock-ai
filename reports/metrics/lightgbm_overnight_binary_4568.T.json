@@ -1,15 +1,15 @@
 {
   "metrics": {
     "accuracy": 0.5136436597110754,
-    "f1": 0.5762237762237762,
-    "auc": 0.5230903207189381,
+    "f1": 0.5652797704447633,
+    "auc": 0.5251154258388986,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4948,
+      "max_p": 0.4946,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.48,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4948,
-      "max_p": 0.5023,
+      "min_p": 0.4946,
+      "max_p": 0.5011,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（弱気）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5023,
-      "max_p": 0.5031,
+      "min_p": 0.5011,
+      "max_p": 0.5028,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.3871,
-      "description": "実績ギャップアップ率 38.7%（中立・推移注視）"
+      "historical_win_rate": 0.379,
+      "description": "実績ギャップアップ率 37.9%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5031,
-      "max_p": 0.5031,
+      "min_p": 0.5028,
+      "max_p": 0.5028,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.528,
-      "description": "実績ギャップアップ率 52.8%（堅調）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5031,
+      "min_p": 0.5028,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（最高勝率群）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,11 +135,11 @@
       "importance": 3.0
     },
     {
-      "feature": "sector_relative_return",
-      "importance": 3.0
+      "feature": "rsi_14",
+      "importance": 2.0
     },
     {
-      "feature": "rsi_14",
+      "feature": "sector_relative_return",
       "importance": 2.0
     },
     {

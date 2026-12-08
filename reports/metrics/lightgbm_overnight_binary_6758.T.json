@@ -2,14 +2,14 @@
   "metrics": {
     "accuracy": 0.4751203852327448,
     "f1": 0.6441784548422198,
-    "auc": 0.497262170427308,
+    "auc": 0.5072888255227704,
     "rows": 623
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5228,
+      "max_p": 0.5226,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.48,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5228,
+      "min_p": 0.5226,
       "max_p": 0.5268,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（弱気）"
+      "historical_win_rate": 0.496,
+      "description": "実績ギャップアップ率 49.6%（弱気）"
     },
     {
       "quantile": "Q3",
       "min_p": 0.5268,
-      "max_p": 0.5286,
+      "max_p": 0.5319,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4758,
-      "description": "実績ギャップアップ率 47.6%（中立・推移注視）"
+      "historical_win_rate": 0.4839,
+      "description": "実績ギャップアップ率 48.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5299,
-      "max_p": 0.5325,
+      "min_p": 0.5319,
+      "max_p": 0.5327,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（堅調）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5325,
+      "min_p": 0.5327,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（最高勝率群）"
+      "historical_win_rate": 0.456,
+      "description": "実績ギャップアップ率 45.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -151,10 +151,6 @@
       "importance": 2.0
     },
     {
-      "feature": "afml_fracdiff_vol_d04",
-      "importance": 2.0
-    },
-    {
       "feature": "afml_fracdiff_zscore_20",
       "importance": 2.0
     },
@@ -165,6 +161,10 @@
     {
       "feature": "chan_variance_ratio_10d",
       "importance": 2.0
+    },
+    {
+      "feature": "close_position",
+      "importance": 1.0
     },
     {
       "feature": "volume_change_1d",
