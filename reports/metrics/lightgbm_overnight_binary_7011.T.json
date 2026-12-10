@@ -2,14 +2,14 @@
   "metrics": {
     "accuracy": 0.5256410256410257,
     "f1": 0.616580310880829,
-    "auc": 0.5214197524459708,
+    "auc": 0.5221875226959111,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4958,
+      "max_p": 0.496,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.536,
@@ -17,8 +17,8 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4958,
-      "max_p": 0.5001,
+      "min_p": 0.496,
+      "max_p": 0.5003,
       "label": "弱気帯",
       "direction": "down",
       "historical_win_rate": 0.504,
@@ -26,8 +26,8 @@
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5001,
-      "max_p": 0.5015,
+      "min_p": 0.5003,
+      "max_p": 0.5017,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.5081,
@@ -35,21 +35,21 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5015,
-      "max_p": 0.5073,
+      "min_p": 0.5017,
+      "max_p": 0.5075,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（堅調）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5073,
+      "min_p": 0.5075,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.576,
-      "description": "実績ギャップアップ率 57.6%（最高勝率群）"
+      "historical_win_rate": 0.592,
+      "description": "実績ギャップアップ率 59.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
