@@ -2,14 +2,14 @@
   "metrics": {
     "accuracy": 0.5176282051282052,
     "f1": 0.6821541710665259,
-    "auc": 0.4897400820793434,
+    "auc": 0.4809612951667815,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5169,
+      "max_p": 0.5172,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.56,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5169,
-      "max_p": 0.5173,
+      "min_p": 0.5172,
+      "max_p": 0.5193,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（弱気）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5173,
-      "max_p": 0.5219,
+      "min_p": 0.5193,
+      "max_p": 0.5221,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5484,
-      "description": "実績ギャップアップ率 54.8%（中立・推移注視）"
+      "historical_win_rate": 0.5565,
+      "description": "実績ギャップアップ率 55.6%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5219,
-      "max_p": 0.525,
+      "min_p": 0.5221,
+      "max_p": 0.5252,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（堅調）"
+      "historical_win_rate": 0.496,
+      "description": "実績ギャップアップ率 49.6%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.525,
+      "min_p": 0.5252,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（最高勝率群）"
+      "historical_win_rate": 0.456,
+      "description": "実績ギャップアップ率 45.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -139,6 +139,10 @@
       "importance": 2.0
     },
     {
+      "feature": "close_vs_ma_5",
+      "importance": 2.0
+    },
+    {
       "feature": "macd_signal",
       "importance": 2.0
     },
@@ -155,19 +159,15 @@
       "importance": 2.0
     },
     {
-      "feature": "close_vs_ma_5",
-      "importance": 1.0
-    },
-    {
       "feature": "close_vs_ma_25",
       "importance": 1.0
     },
     {
-      "feature": "volatility_20",
+      "feature": "volume_surge_5d",
       "importance": 1.0
     },
     {
-      "feature": "sector_relative_return",
+      "feature": "volatility_20",
       "importance": 1.0
     }
   ]

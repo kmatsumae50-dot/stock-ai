@@ -1,42 +1,42 @@
 {
   "metrics": {
-    "accuracy": 0.41185897435897434,
+    "accuracy": 0.41346153846153844,
     "f1": 0.0,
-    "auc": 0.4490929717236188,
+    "auc": 0.4435072224340238,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4631,
+      "max_p": 0.4635,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4631,
-      "max_p": 0.4655,
+      "min_p": 0.4635,
+      "max_p": 0.4656,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（弱気）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4655,
-      "max_p": 0.4678,
+      "min_p": 0.4656,
+      "max_p": 0.4673,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.6048,
-      "description": "実績ギャップアップ率 60.5%（中立・推移注視）"
+      "historical_win_rate": 0.629,
+      "description": "実績ギャップアップ率 62.9%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4678,
-      "max_p": 0.4715,
+      "min_p": 0.4673,
+      "max_p": 0.4717,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.536,
@@ -44,12 +44,12 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4715,
+      "min_p": 0.4717,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.584,
-      "description": "実績ギャップアップ率 58.4%（最高勝率群）"
+      "historical_win_rate": 0.592,
+      "description": "実績ギャップアップ率 59.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,12 +131,12 @@
   ],
   "top_features": [
     {
-      "feature": "intraday_return",
+      "feature": "volume_change_1d",
       "importance": 3.0
     },
     {
-      "feature": "volume_change_1d",
-      "importance": 3.0
+      "feature": "intraday_return",
+      "importance": 2.0
     },
     {
       "feature": "high_low_range",
