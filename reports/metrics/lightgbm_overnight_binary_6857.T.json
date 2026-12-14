@@ -2,7 +2,7 @@
   "metrics": {
     "accuracy": 0.5641025641025641,
     "f1": 0.6373333333333333,
-    "auc": 0.5451255431149733,
+    "auc": 0.5448122075534759,
     "rows": 624
   },
   "quantile_cutoffs": [
@@ -27,11 +27,11 @@
     {
       "quantile": "Q3",
       "min_p": 0.5027,
-      "max_p": 0.5088,
+      "max_p": 0.509,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5,
-      "description": "実績ギャップアップ率 50.0%（中立・推移注視）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
