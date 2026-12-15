@@ -1,37 +1,37 @@
 {
   "metrics": {
-    "accuracy": 0.532051282051282,
-    "f1": 0.688034188034188,
-    "auc": 0.48425863760780874,
+    "accuracy": 0.530448717948718,
+    "f1": 0.689289501590668,
+    "auc": 0.48815782678303987,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5078,
+      "max_p": 0.5079,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.496,
-      "description": "実績ギャップアップ率 49.6%（陰線・下落警戒）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5079,
-      "max_p": 0.515,
+      "min_p": 0.508,
+      "max_p": 0.5149,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（弱気）"
+      "historical_win_rate": 0.56,
+      "description": "実績ギャップアップ率 56.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.515,
+      "min_p": 0.5149,
       "max_p": 0.5208,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（中立・推移注視）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
@@ -39,12 +39,12 @@
       "max_p": 0.5267,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.568,
-      "description": "実績ギャップアップ率 56.8%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5267,
+      "min_p": 0.5268,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -132,22 +132,22 @@
   "top_features": [
     {
       "feature": "chan_regime_momentum_score",
-      "importance": 8.0
+      "importance": 9.0
     },
     {
       "feature": "close_vs_ma_5",
-      "importance": 6.0
+      "importance": 5.0
     },
     {
       "feature": "topix_return_1d",
       "importance": 5.0
     },
     {
-      "feature": "usdjpy_close_vs_ma_25",
+      "feature": "sox_return_1d",
       "importance": 5.0
     },
     {
-      "feature": "sox_return_1d",
+      "feature": "afml_fracdiff_zscore_20",
       "importance": 5.0
     },
     {
@@ -159,7 +159,7 @@
       "importance": 4.0
     },
     {
-      "feature": "vix_stress_score",
+      "feature": "usdjpy_close_vs_ma_25",
       "importance": 4.0
     },
     {
@@ -167,8 +167,8 @@
       "importance": 4.0
     },
     {
-      "feature": "afml_fracdiff_zscore_20",
-      "importance": 4.0
+      "feature": "close_vs_ma_75",
+      "importance": 3.0
     }
   ]
 }

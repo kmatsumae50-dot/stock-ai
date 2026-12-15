@@ -2,14 +2,14 @@
   "metrics": {
     "accuracy": 0.483974358974359,
     "f1": 0.652267818574514,
-    "auc": 0.46077907120233635,
+    "auc": 0.5167208259635555,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5278,
+      "max_p": 0.5302,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.512,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5278,
-      "max_p": 0.5327,
+      "min_p": 0.5302,
+      "max_p": 0.5309,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（弱気）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5329,
-      "max_p": 0.5361,
+      "min_p": 0.5309,
+      "max_p": 0.5344,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（中立・推移注視）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5361,
-      "max_p": 0.5384,
+      "min_p": 0.5344,
+      "max_p": 0.5388,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5384,
+      "min_p": 0.5388,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（最高勝率群）"
+      "historical_win_rate": 0.432,
+      "description": "実績ギャップアップ率 43.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,23 +131,23 @@
   ],
   "top_features": [
     {
+      "feature": "high_low_range",
+      "importance": 3.0
+    },
+    {
       "feature": "n225_return_1d",
       "importance": 3.0
     },
     {
-      "feature": "chan_hurst_20d",
+      "feature": "usdjpy_return_1d",
       "importance": 3.0
     },
     {
-      "feature": "volume_change_1d",
+      "feature": "nvda_return_1d",
       "importance": 2.0
     },
     {
-      "feature": "ml4at_alpha_06",
-      "importance": 2.0
-    },
-    {
-      "feature": "ml4at_alpha_44",
+      "feature": "afml_fracdiff_zscore_20",
       "importance": 2.0
     },
     {
@@ -163,11 +163,11 @@
       "importance": 1.0
     },
     {
-      "feature": "vol_adjusted_momentum_5d",
+      "feature": "bb_percent_b",
       "importance": 1.0
     },
     {
-      "feature": "macd_hist",
+      "feature": "sector_relative_return",
       "importance": 1.0
     }
   ]

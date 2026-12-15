@@ -1,50 +1,50 @@
 {
   "metrics": {
     "accuracy": 0.46314102564102566,
-    "f1": 0.12987012987012986,
-    "auc": 0.5155424793113486,
+    "f1": 0.1432225063938619,
+    "auc": 0.5008888842683079,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4891,
+      "max_p": 0.4889,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（陰線・下落警戒）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4891,
-      "max_p": 0.4898,
+      "min_p": 0.4889,
+      "max_p": 0.4899,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（弱気）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4898,
-      "max_p": 0.4946,
+      "min_p": 0.4899,
+      "max_p": 0.4929,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5484,
-      "description": "実績ギャップアップ率 54.8%（中立・推移注視）"
+      "historical_win_rate": 0.5887,
+      "description": "実績ギャップアップ率 58.9%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4946,
-      "max_p": 0.4983,
+      "min_p": 0.4929,
+      "max_p": 0.4979,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（堅調）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4983,
+      "min_p": 0.4979,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -143,19 +143,11 @@
       "importance": 2.0
     },
     {
-      "feature": "high_low_range",
-      "importance": 2.0
-    },
-    {
       "feature": "vol_adjusted_momentum_1d",
       "importance": 2.0
     },
     {
-      "feature": "volume_surge_20d",
-      "importance": 2.0
-    },
-    {
-      "feature": "chan_regime_momentum_score",
+      "feature": "volume_change_1d",
       "importance": 2.0
     },
     {
@@ -163,11 +155,19 @@
       "importance": 2.0
     },
     {
+      "feature": "high_low_range",
+      "importance": 1.0
+    },
+    {
       "feature": "close_vs_ma_25",
       "importance": 1.0
     },
     {
       "feature": "vol_adjusted_momentum_5d",
+      "importance": 1.0
+    },
+    {
+      "feature": "volume_surge_20d",
       "importance": 1.0
     }
   ]
