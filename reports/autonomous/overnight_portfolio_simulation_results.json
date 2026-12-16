@@ -9,16 +9,16 @@
           "strategy_name": "q5_equal_weight",
           "cost_bps": 0.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1964352.3479909522,
-          "cumulative_return": 0.9643523479909522,
-          "cagr": 0.290921757871635,
-          "sharpe_ratio": 1.6291549702801698,
+          "final_equity": 1964600.4779154263,
+          "cumulative_return": 0.9646004779154262,
+          "cagr": 0.2909834288969182,
+          "sharpe_ratio": 1.6294864685899513,
           "max_drawdown": 0.15079166837052235,
           "total_days": 661,
           "active_days": 661,
           "win_rate": 0.573373676248109,
-          "profit_factor": 1.349403208957724,
-          "avg_trade_bps": 10.769224035863067
+          "profit_factor": 1.3495245341741695,
+          "avg_trade_bps": 10.771104987061973
         },
         "trade_logs": [
           {
@@ -11889,15 +11889,15 @@
             "long_picks": [
               "9766.T",
               "6758.T",
-              "5802.T",
               "8035.T",
+              "8053.T",
               "8002.T"
             ],
             "short_picks": [],
-            "gross_return": -0.015718699493536867,
-            "net_return": -0.015718699493536867,
-            "pnl": -31370.16241353514,
-            "equity": 1964352.3479909522,
+            "gross_return": -0.015594368619289367,
+            "net_return": -0.015594368619289367,
+            "pnl": -31122.032489061134,
+            "equity": 1964600.4779154263,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -11905,17 +11905,17 @@
           {
             "date": "2026-12-16",
             "long_picks": [
+              "3382.T",
               "5802.T",
-              "6758.T",
-              "9766.T",
-              "7267.T",
-              "8411.T"
+              "9433.T",
+              "8053.T",
+              "7011.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1964352.3479909522,
+            "equity": 1964600.4779154263,
             "is_pending": true
           }
         ],
@@ -14562,11 +14562,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1964352.3479909522
+            "equity": 1964600.4779154263
           },
           {
             "date": "2026-12-16",
-            "equity": 1964352.3479909522
+            "equity": 1964600.4779154263
           }
         ]
       },
@@ -14575,16 +14575,16 @@
           "strategy_name": "elite_top2_long",
           "cost_bps": 0.0,
           "initial_capital": 1000000.0,
-          "final_equity": 2655624.950578921,
-          "cumulative_return": 1.655624950578921,
-          "cagr": 0.4468587994421087,
-          "sharpe_ratio": 2.4378852747855313,
+          "final_equity": 2660038.5828839745,
+          "cumulative_return": 1.6600385828839745,
+          "cagr": 0.44776781193375825,
+          "sharpe_ratio": 2.4423373113034224,
           "max_drawdown": 0.1414122223662263,
           "total_days": 661,
           "active_days": 545,
           "win_rate": 0.5834862385321101,
-          "profit_factor": 1.6701847301284458,
-          "avg_trade_bps": 18.5215444598931
+          "profit_factor": 1.6731740323933093,
+          "avg_trade_bps": 18.55183298949897
         },
         "trade_logs": [
           {
@@ -23936,13 +23936,13 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [],
-            "gross_return": -0.006780395121528881,
-            "net_return": -0.006780395121528881,
-            "pnl": -18129.10898161228,
-            "equity": 2655624.950578921,
+            "gross_return": -0.005129670258008978,
+            "net_return": -0.005129670258008978,
+            "pnl": -13715.476676558434,
+            "equity": 2660038.5828839745,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -23951,13 +23951,13 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 2655624.950578921,
+            "equity": 2660038.5828839745,
             "is_pending": true
           }
         ],
@@ -26604,11 +26604,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 2655624.950578921
+            "equity": 2660038.5828839745
           },
           {
             "date": "2026-12-16",
-            "equity": 2655624.950578921
+            "equity": 2660038.5828839745
           }
         ]
       },
@@ -26617,16 +26617,16 @@
           "strategy_name": "long_short_spread",
           "cost_bps": 0.0,
           "initial_capital": 1000000.0,
-          "final_equity": 2653805.616000406,
-          "cumulative_return": 1.653805616000406,
-          "cagr": 0.4464838238006341,
-          "sharpe_ratio": 2.23809042055519,
+          "final_equity": 2652218.747086737,
+          "cumulative_return": 1.6522187470867369,
+          "cagr": 0.44615663017919127,
+          "sharpe_ratio": 2.237033956433833,
           "max_drawdown": 0.16312302666835637,
           "total_days": 661,
           "active_days": 660,
           "win_rate": 0.5833333333333334,
-          "profit_factor": 1.552090919990326,
-          "avg_trade_bps": 15.382840535861218
+          "profit_factor": 1.551561174589793,
+          "avg_trade_bps": 15.37361599318176
         },
         "trade_logs": [
           {
@@ -38127,16 +38127,15 @@
             "date": "2026-12-15",
             "long_picks": [
               "6758.T",
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [
-              "8316.T",
               "8306.T"
             ],
-            "gross_return": 0.018161887952070965,
-            "net_return": 0.018161887952070965,
-            "pnl": 47338.36614265896,
-            "equity": 2653805.616000406,
+            "gross_return": 0.017553068135226585,
+            "net_return": 0.017553068135226585,
+            "pnl": 45751.49722898969,
+            "equity": 2652218.747086737,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -38145,16 +38144,15 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [
-              "8316.T",
-              "9104.T"
+              "8316.T"
             ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 2653805.616000406,
+            "equity": 2652218.747086737,
             "is_pending": true
           }
         ],
@@ -40801,11 +40799,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 2653805.616000406
+            "equity": 2652218.747086737
           },
           {
             "date": "2026-12-16",
-            "equity": 2653805.616000406
+            "equity": 2652218.747086737
           }
         ]
       },
@@ -51493,7 +51491,7 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "execution_tactic": "NO_PICKS",
             "short_picks": [],
@@ -54160,16 +54158,16 @@
           "strategy_name": "dual_shift_compound",
           "cost_bps": 0.0,
           "initial_capital": 1000000.0,
-          "final_equity": 3355511.1319295643,
-          "cumulative_return": 2.355511131929564,
-          "cagr": 0.5807010041162153,
-          "sharpe_ratio": 2.708830786064574,
+          "final_equity": 3359686.6348407115,
+          "cumulative_return": 2.3596866348407115,
+          "cagr": 0.5814446573177336,
+          "sharpe_ratio": 2.7117757056982748,
           "max_drawdown": 0.08221482364642821,
           "total_days": 661,
           "active_days": 550,
           "win_rate": 0.58,
-          "profit_factor": 1.9455517091105463,
-          "avg_trade_bps": 22.749544553889532
+          "profit_factor": 1.9488181908790922,
+          "avg_trade_bps": 22.77205443839207
         },
         "trade_logs": [
           {
@@ -64269,32 +64267,32 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "intraday_picks": [],
             "short_picks": [],
-            "overnight_return": -0.005085296341146661,
+            "overnight_return": -0.0038472526935067336,
             "intraday_return": 0.0,
-            "gross_return": -0.005085296341146628,
-            "net_return": -0.005085296341146628,
-            "pnl": -17150.986329908734,
-            "equity": 3355511.1319295643,
+            "gross_return": -0.0038472526935067197,
+            "net_return": -0.0038472526935067197,
+            "pnl": -12975.483418761838,
+            "equity": 3359686.6348407115,
             "is_pending": false
           },
           {
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "intraday_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 3355511.1319295643,
+            "equity": 3359686.6348407115,
             "is_pending": true
           }
         ],
@@ -66941,11 +66939,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 3355511.1319295643
+            "equity": 3359686.6348407115
           },
           {
             "date": "2026-12-16",
-            "equity": 3355511.1319295643
+            "equity": 3359686.6348407115
           }
         ]
       }
@@ -66956,16 +66954,16 @@
           "strategy_name": "q5_equal_weight",
           "cost_bps": 5.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1383796.433713193,
-          "cumulative_return": 0.38379643371319294,
-          "cagr": 0.1307213701660519,
-          "sharpe_ratio": 0.8741232105484644,
+          "final_equity": 1383971.3187412939,
+          "cumulative_return": 0.38397131874129387,
+          "cagr": 0.13077541541362248,
+          "sharpe_ratio": 0.8744568064856115,
           "max_drawdown": 0.1556132854848622,
           "total_days": 661,
           "active_days": 661,
           "win_rate": 0.5537065052950075,
-          "profit_factor": 1.168052925977223,
-          "avg_trade_bps": 5.395034925579663
+          "profit_factor": 1.1681423786979943,
+          "avg_trade_bps": 5.396915876778568
         },
         "trade_logs": [
           {
@@ -78836,15 +78834,15 @@
             "long_picks": [
               "9766.T",
               "6758.T",
-              "5802.T",
               "8035.T",
+              "8053.T",
               "8002.T"
             ],
             "short_picks": [],
-            "gross_return": -0.015718699493536867,
-            "net_return": -0.016218699493536867,
-            "pnl": -22813.381904157104,
-            "equity": 1383796.433713193,
+            "gross_return": -0.015594368619289367,
+            "net_return": -0.016094368619289368,
+            "pnl": -22638.496876056284,
+            "equity": 1383971.3187412939,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -78852,17 +78850,17 @@
           {
             "date": "2026-12-16",
             "long_picks": [
+              "3382.T",
               "5802.T",
-              "6758.T",
-              "9766.T",
-              "7267.T",
-              "8411.T"
+              "9433.T",
+              "8053.T",
+              "7011.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1383796.433713193,
+            "equity": 1383971.3187412939,
             "is_pending": true
           }
         ],
@@ -81509,11 +81507,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1383796.433713193
+            "equity": 1383971.3187412939
           },
           {
             "date": "2026-12-16",
-            "equity": 1383796.433713193
+            "equity": 1383971.3187412939
           }
         ]
       },
@@ -81522,16 +81520,16 @@
           "strategy_name": "elite_top2_long",
           "cost_bps": 5.0,
           "initial_capital": 1000000.0,
-          "final_equity": 2206727.800401965,
-          "cumulative_return": 1.206727800401965,
-          "cagr": 0.34899667690390723,
-          "sharpe_ratio": 2.0161511827279073,
+          "final_equity": 2210135.5268044793,
+          "cumulative_return": 1.2101355268044793,
+          "cagr": 0.34978418858354066,
+          "sharpe_ratio": 2.020242178484644,
           "max_drawdown": 0.14214457056238158,
           "total_days": 661,
           "active_days": 545,
           "win_rate": 0.5651376146788991,
-          "profit_factor": 1.5289625093729844,
-          "avg_trade_bps": 15.10330566578137
+          "profit_factor": 1.5312498263092051,
+          "avg_trade_bps": 15.13146253698684
         },
         "trade_logs": [
           {
@@ -90883,13 +90881,13 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [],
-            "gross_return": -0.006057360736355095,
-            "net_return": -0.006277910793935203,
-            "pnl": -13941.161646601582,
-            "equity": 2206727.800401965,
+            "gross_return": -0.004582662611011046,
+            "net_return": -0.004743361313237167,
+            "pnl": -10533.435244087706,
+            "equity": 2210135.5268044793,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -90898,13 +90896,13 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 2206727.800401965,
+            "equity": 2210135.5268044793,
             "is_pending": true
           }
         ],
@@ -93551,11 +93549,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 2206727.800401965
+            "equity": 2210135.5268044793
           },
           {
             "date": "2026-12-16",
-            "equity": 2206727.800401965
+            "equity": 2210135.5268044793
           }
         ]
       },
@@ -93564,16 +93562,16 @@
           "strategy_name": "long_short_spread",
           "cost_bps": 5.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1916948.8679563696,
-          "cumulative_return": 0.9169488679563695,
-          "cagr": 0.27904991148801694,
-          "sharpe_ratio": 1.520434242420183,
+          "final_equity": 1915802.0465292274,
+          "cumulative_return": 0.9158020465292274,
+          "cagr": 0.2787604491236122,
+          "sharpe_ratio": 1.5192859041238458,
           "max_drawdown": 0.18361080904839192,
           "total_days": 661,
           "active_days": 660,
           "win_rate": 0.5454545454545454,
-          "profit_factor": 1.345828806973474,
-          "avg_trade_bps": 10.448711370737733
+          "profit_factor": 1.3453962813443798,
+          "avg_trade_bps": 10.439486828058273
         },
         "trade_logs": [
           {
@@ -105074,16 +105072,15 @@
             "date": "2026-12-15",
             "long_picks": [
               "6758.T",
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [
-              "8316.T",
               "8306.T"
             ],
-            "gross_return": 0.018161887952070965,
-            "net_return": 0.017661887952070965,
-            "pnl": 33269.336816600175,
-            "equity": 1916948.8679563696,
+            "gross_return": 0.017553068135226585,
+            "net_return": 0.017053068135226584,
+            "pnl": 32122.515389458153,
+            "equity": 1915802.0465292274,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -105092,16 +105089,15 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [
-              "8316.T",
-              "9104.T"
+              "8316.T"
             ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1916948.8679563696,
+            "equity": 1915802.0465292274,
             "is_pending": true
           }
         ],
@@ -107748,11 +107744,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1916948.8679563696
+            "equity": 1915802.0465292274
           },
           {
             "date": "2026-12-16",
-            "equity": 1916948.8679563696
+            "equity": 1915802.0465292274
           }
         ]
       },
@@ -118440,7 +118436,7 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "execution_tactic": "NO_PICKS",
             "short_picks": [],
@@ -121107,16 +121103,16 @@
           "strategy_name": "dual_shift_compound",
           "cost_bps": 5.0,
           "initial_capital": 1000000.0,
-          "final_equity": 2827292.995635413,
-          "cumulative_return": 1.8272929956354131,
-          "cagr": 0.48154598239449187,
-          "sharpe_ratio": 2.3741338153949645,
+          "final_equity": 2830562.354943656,
+          "cumulative_return": 1.8305623549436558,
+          "cagr": 0.4821937056043475,
+          "sharpe_ratio": 2.376869723883188,
           "max_drawdown": 0.08730731936461558,
           "total_days": 661,
           "active_days": 550,
           "win_rate": 0.5636363636363636,
-          "profit_factor": 1.7839376917696412,
-          "avg_trade_bps": 19.607132367808628
+          "profit_factor": 1.7864433697871887,
+          "avg_trade_bps": 19.62805804254542
         },
         "trade_logs": [
           {
@@ -131216,32 +131212,32 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "intraday_picks": [],
             "short_picks": [],
-            "overnight_return": -0.004708433095451403,
+            "overnight_return": -0.003557520984927875,
             "intraday_return": 0.0,
-            "gross_return": -0.004208433095451436,
-            "net_return": -0.004708433095451436,
-            "pnl": -13375.095654220975,
-            "equity": 2827292.995635413,
+            "gross_return": -0.0030575209849278977,
+            "net_return": -0.0035575209849278977,
+            "pnl": -10105.73634597795,
+            "equity": 2830562.354943656,
             "is_pending": false
           },
           {
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "intraday_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 2827292.995635413,
+            "equity": 2830562.354943656,
             "is_pending": true
           }
         ],
@@ -133888,11 +133884,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 2827292.995635413
+            "equity": 2830562.354943656
           },
           {
             "date": "2026-12-16",
-            "equity": 2827292.995635413
+            "equity": 2830562.354943656
           }
         ]
       }
@@ -133903,16 +133899,16 @@
           "strategy_name": "q5_equal_weight",
           "cost_bps": 10.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1040344.1557244258,
-          "cumulative_return": 0.040344155724425734,
-          "cagr": 0.015071438683790905,
-          "sharpe_ratio": 0.17875295530764923,
+          "final_equity": 1040433.1097312486,
+          "cumulative_return": 0.04043310973124847,
+          "cagr": 0.015104264240195064,
+          "sharpe_ratio": 0.17899235237149475,
           "max_drawdown": 0.16940834057025259,
           "total_days": 661,
           "active_days": 661,
           "win_rate": 0.5264750378214826,
-          "profit_factor": 1.0224166444255949,
-          "avg_trade_bps": 0.969297713629621
+          "profit_factor": 1.0224671808910206,
+          "avg_trade_bps": 0.9705765710056926
         },
         "trade_logs": [
           {
@@ -145783,15 +145779,15 @@
             "long_picks": [
               "9766.T",
               "6758.T",
-              "5802.T",
               "8035.T",
+              "8053.T",
               "8002.T"
             ],
             "short_picks": [],
-            "gross_return": -0.010687132553613877,
-            "net_return": -0.011367031839048284,
-            "pnl": -11961.592949591091,
-            "equity": 1040344.1557244258,
+            "gross_return": -0.010602600081055565,
+            "net_return": -0.011282499366489972,
+            "pnl": -11872.638942768352,
+            "equity": 1040433.1097312486,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -145799,17 +145795,17 @@
           {
             "date": "2026-12-16",
             "long_picks": [
+              "3382.T",
               "5802.T",
-              "6758.T",
-              "9766.T",
-              "7267.T",
-              "8411.T"
+              "9433.T",
+              "8053.T",
+              "7011.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1040344.1557244258,
+            "equity": 1040433.1097312486,
             "is_pending": true
           }
         ],
@@ -148456,11 +148452,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1040344.1557244258
+            "equity": 1040433.1097312486
           },
           {
             "date": "2026-12-16",
-            "equity": 1040344.1557244258
+            "equity": 1040433.1097312486
           }
         ]
       },
@@ -148469,16 +148465,16 @@
           "strategy_name": "elite_top2_long",
           "cost_bps": 10.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1891351.1727734206,
-          "cumulative_return": 0.8913511727734207,
-          "cagr": 0.27256313887306627,
-          "sharpe_ratio": 1.6911089516615263,
+          "final_equity": 1893199.865221176,
+          "cumulative_return": 0.8931998652211761,
+          "cagr": 0.27303344264129903,
+          "sharpe_ratio": 1.6937100374140284,
           "max_drawdown": 0.14237988130807586,
           "total_days": 661,
           "active_days": 490,
           "win_rate": 0.5530612244897959,
-          "profit_factor": 1.450951568948783,
-          "avg_trade_bps": 13.60235413414967
+          "profit_factor": 1.4523098981160494,
+          "avg_trade_bps": 13.6222190224438
         },
         "trade_logs": [
           {
@@ -157621,13 +157617,13 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [],
-            "gross_return": -0.003877315617885347,
-            "net_return": -0.004159663729546741,
-            "pnl": -7900.247245141355,
-            "equity": 1891351.1727734206,
+            "gross_return": -0.002977464680227794,
+            "net_return": -0.003186284203134437,
+            "pnl": -6051.554797385791,
+            "equity": 1893199.865221176,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -157635,13 +157631,14 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1891351.1727734206,
+            "equity": 1893199.865221176,
             "is_pending": true
           }
         ],
@@ -160288,11 +160285,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1891351.1727734206
+            "equity": 1893199.865221176
           },
           {
             "date": "2026-12-16",
-            "equity": 1891351.1727734206
+            "equity": 1893199.865221176
           }
         ]
       },
@@ -160301,16 +160298,16 @@
           "strategy_name": "long_short_spread",
           "cost_bps": 10.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1381842.0874338204,
-          "cumulative_return": 0.3818420874338204,
-          "cagr": 0.13011712351673466,
-          "sharpe_ratio": 0.7983941106392104,
+          "final_equity": 1381014.9891552236,
+          "cumulative_return": 0.3810149891552237,
+          "cagr": 0.1298612404545334,
+          "sharpe_ratio": 0.7971533615038999,
           "max_drawdown": 0.24246907896841371,
           "total_days": 661,
           "active_days": 660,
           "win_rate": 0.5015151515151515,
-          "profit_factor": 1.16108172480096,
-          "avg_trade_bps": 5.485796305040278
+          "profit_factor": 1.1607328098393024,
+          "avg_trade_bps": 5.476571762360817
         },
         "trade_logs": [
           {
@@ -171811,16 +171808,15 @@
             "date": "2026-12-15",
             "long_picks": [
               "6758.T",
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [
-              "8316.T",
               "8306.T"
             ],
-            "gross_return": 0.018161887952070965,
-            "net_return": 0.017161887952070964,
-            "pnl": 23314.891516179705,
-            "equity": 1381842.0874338204,
+            "gross_return": 0.017553068135226585,
+            "net_return": 0.016553068135226584,
+            "pnl": 22487.79323758302,
+            "equity": 1381014.9891552236,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -171829,16 +171825,15 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [
-              "8316.T",
-              "9104.T"
+              "8316.T"
             ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1381842.0874338204,
+            "equity": 1381014.9891552236,
             "is_pending": true
           }
         ],
@@ -174485,11 +174480,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1381842.0874338204
+            "equity": 1381014.9891552236
           },
           {
             "date": "2026-12-16",
-            "equity": 1381842.0874338204
+            "equity": 1381014.9891552236
           }
         ]
       },
@@ -185177,7 +185172,7 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "execution_tactic": "NO_PICKS",
             "short_picks": [],
@@ -187844,16 +187839,16 @@
           "strategy_name": "dual_shift_compound",
           "cost_bps": 10.0,
           "initial_capital": 1000000.0,
-          "final_equity": 2165563.078344505,
-          "cumulative_return": 1.1655630783445048,
-          "cagr": 0.3394233517719858,
-          "sharpe_ratio": 1.935379471007768,
+          "final_equity": 2166494.377140671,
+          "cumulative_return": 1.1664943771406708,
+          "cagr": 0.33964118120621234,
+          "sharpe_ratio": 1.93644712424693,
           "max_drawdown": 0.09237338655016128,
           "total_days": 661,
           "active_days": 498,
           "win_rate": 0.5461847389558233,
-          "profit_factor": 1.5797069717492491,
-          "avg_trade_bps": 16.17099361047629
+          "profit_factor": 1.5804390196956508,
+          "avg_trade_bps": 16.179613296643915
         },
         "trade_logs": [
           {
@@ -197744,31 +197739,32 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "intraday_picks": [],
             "short_picks": [],
-            "overnight_return": -0.0018344117047301128,
+            "overnight_return": -0.0014051513335822867,
             "intraday_return": 0.0,
-            "gross_return": -0.0008344117047300878,
-            "net_return": -0.0018344117047300879,
-            "pnl": -3979.8349139956067,
-            "equity": 2165563.078344505,
+            "gross_return": -0.0004051513335823218,
+            "net_return": -0.0014051513335823218,
+            "pnl": -3048.5361178292574,
+            "equity": 2166494.377140671,
             "is_pending": false
           },
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "intraday_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 2165563.078344505,
+            "equity": 2166494.377140671,
             "is_pending": true
           }
         ],
@@ -200415,11 +200411,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 2165563.078344505
+            "equity": 2166494.377140671
           },
           {
             "date": "2026-12-16",
-            "equity": 2165563.078344505
+            "equity": 2166494.377140671
           }
         ]
       }
@@ -200430,16 +200426,16 @@
           "strategy_name": "q5_equal_weight",
           "cost_bps": 20.0,
           "initial_capital": 1000000.0,
-          "final_equity": 817951.6372451078,
-          "cumulative_return": -0.18204836275489222,
-          "cagr": -0.07318662131220954,
-          "sharpe_ratio": -1.1193260737980328,
+          "final_equity": 817977.1745275037,
+          "cumulative_return": -0.18202282547249637,
+          "cagr": -0.07317567737277197,
+          "sharpe_ratio": -1.1191602556701374,
           "max_drawdown": 0.19611118482121795,
           "total_days": 661,
           "active_days": 661,
           "win_rate": 0.4795763993948563,
-          "profit_factor": 0.7845306489580983,
-          "avg_trade_bps": -2.952351513177983
+          "profit_factor": 0.7845543625011414,
+          "avg_trade_bps": -2.951881275378257
         },
         "trade_logs": [
           {
@@ -212310,15 +212306,15 @@
             "long_picks": [
               "9766.T",
               "6758.T",
-              "5802.T",
               "8035.T",
+              "8053.T",
               "8002.T"
             ],
             "short_picks": [],
-            "gross_return": -0.003929674873384217,
-            "net_return": -0.004429674873384217,
-            "pnl": -3639.3810901177003,
-            "equity": 817951.6372451078,
+            "gross_return": -0.0038985921548223418,
+            "net_return": -0.004398592154822342,
+            "pnl": -3613.843807721822,
+            "equity": 817977.1745275037,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -212326,17 +212322,17 @@
           {
             "date": "2026-12-16",
             "long_picks": [
+              "3382.T",
               "5802.T",
-              "6758.T",
-              "9766.T",
-              "7267.T",
-              "8411.T"
+              "9433.T",
+              "8053.T",
+              "7011.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 817951.6372451078,
+            "equity": 817977.1745275037,
             "is_pending": true
           }
         ],
@@ -214983,11 +214979,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 817951.6372451078
+            "equity": 817977.1745275037
           },
           {
             "date": "2026-12-16",
-            "equity": 817951.6372451078
+            "equity": 817977.1745275037
           }
         ]
       },
@@ -214996,16 +214992,16 @@
           "strategy_name": "elite_top2_long",
           "cost_bps": 20.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1480995.4038696254,
-          "cumulative_return": 0.48099540386962536,
-          "cagr": 0.16012808895025077,
-          "sharpe_ratio": 1.1025897030886582,
+          "final_equity": 1482301.3611565204,
+          "cumulative_return": 0.48230136115652034,
+          "cagr": 0.16051490165753934,
+          "sharpe_ratio": 1.1049639716692494,
           "max_drawdown": 0.144838085681988,
           "total_days": 661,
           "active_days": 476,
           "win_rate": 0.5147058823529411,
-          "profit_factor": 1.2865326570568756,
-          "avg_trade_bps": 8.819368322106946
+          "profit_factor": 1.2875343185702954,
+          "avg_trade_bps": 8.837827851804882
         },
         "trade_logs": [
           {
@@ -224101,13 +224097,13 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [],
-            "gross_return": -0.003105088404538819,
-            "net_return": -0.003557316664481907,
-            "pnl": -5287.177795887921,
-            "equity": 1480995.4038696254,
+            "gross_return": -0.002349137380899386,
+            "net_return": -0.002678643050860207,
+            "pnl": -3981.2205089928957,
+            "equity": 1482301.3611565204,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -224115,13 +224111,14 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1480995.4038696254,
+            "equity": 1482301.3611565204,
             "is_pending": true
           }
         ],
@@ -226768,11 +226765,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1480995.4038696254
+            "equity": 1482301.3611565204
           },
           {
             "date": "2026-12-16",
-            "equity": 1480995.4038696254
+            "equity": 1482301.3611565204
           }
         ]
       },
@@ -226781,16 +226778,16 @@
           "strategy_name": "long_short_spread",
           "cost_bps": 20.0,
           "initial_capital": 1000000.0,
-          "final_equity": 711209.644930192,
-          "cumulative_return": -0.288790355069808,
-          "cagr": -0.12093029733622174,
-          "sharpe_ratio": -0.667766546875335,
+          "final_equity": 710783.5331748722,
+          "cumulative_return": -0.2892164668251278,
+          "cagr": -0.12112953372101831,
+          "sharpe_ratio": -0.6691974424687473,
           "max_drawdown": 0.4181926314776512,
           "total_days": 661,
           "active_days": 660,
           "win_rate": 0.44242424242424244,
-          "profit_factor": 0.8514949065050386,
-          "avg_trade_bps": -4.579461674058502
+          "profit_factor": 0.8512757864238025,
+          "avg_trade_bps": -4.588686216737962
         },
         "trade_logs": [
           {
@@ -238291,16 +238288,15 @@
             "date": "2026-12-15",
             "long_picks": [
               "6758.T",
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [
-              "8316.T",
               "8306.T"
             ],
-            "gross_return": 0.018161887952070965,
-            "net_return": 0.016161887952070964,
-            "pnl": 11311.672606575947,
-            "equity": 711209.644930192,
+            "gross_return": 0.017553068135226585,
+            "net_return": 0.015553068135226585,
+            "pnl": 10885.56085125613,
+            "equity": 710783.5331748722,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -238309,16 +238305,15 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [
-              "8316.T",
-              "9104.T"
+              "8316.T"
             ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 711209.644930192,
+            "equity": 710783.5331748722,
             "is_pending": true
           }
         ],
@@ -240965,11 +240960,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 711209.644930192
+            "equity": 710783.5331748722
           },
           {
             "date": "2026-12-16",
-            "equity": 711209.644930192
+            "equity": 710783.5331748722
           }
         ]
       },
@@ -251657,7 +251652,7 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "execution_tactic": "NO_PICKS",
             "short_picks": [],
@@ -254324,16 +254319,16 @@
           "strategy_name": "dual_shift_compound",
           "cost_bps": 20.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1698770.2890979655,
-          "cumulative_return": 0.6987702890979655,
-          "cagr": 0.22191315148656554,
-          "sharpe_ratio": 1.4474965245934504,
+          "final_equity": 1699218.5668863698,
+          "cumulative_return": 0.6992185668863697,
+          "cagr": 0.22203509419214051,
+          "sharpe_ratio": 1.448192678214078,
           "max_drawdown": 0.11639123853836313,
           "total_days": 661,
           "active_days": 486,
           "win_rate": 0.5102880658436214,
-          "profit_factor": 1.4242875715889025,
-          "avg_trade_bps": 11.477225897697819
+          "profit_factor": 1.4246753548081192,
+          "avg_trade_bps": 11.482649808893017
         },
         "trade_logs": [
           {
@@ -264177,31 +264172,32 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "intraday_picks": [],
             "short_picks": [],
-            "overnight_return": -0.001067194999344572,
+            "overnight_return": -0.0008035929152580622,
             "intraday_return": 0.0,
-            "gross_return": 0.0009328050006553994,
-            "net_return": -0.0010671949993446006,
-            "pnl": -1814.8559627685274,
-            "equity": 1698770.2890979655,
+            "gross_return": 0.0011964070847418889,
+            "net_return": -0.0008035929152581112,
+            "pnl": -1366.578174363993,
+            "equity": 1699218.5668863698,
             "is_pending": false
           },
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "intraday_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1698770.2890979655,
+            "equity": 1699218.5668863698,
             "is_pending": true
           }
         ],
@@ -266848,11 +266844,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1698770.2890979655
+            "equity": 1699218.5668863698
           },
           {
             "date": "2026-12-16",
-            "equity": 1698770.2890979655
+            "equity": 1699218.5668863698
           }
         ]
       }
@@ -266863,16 +266859,16 @@
           "strategy_name": "q5_equal_weight",
           "cost_bps": 30.0,
           "initial_capital": 1000000.0,
-          "final_equity": 706532.0968676048,
-          "cumulative_return": -0.29346790313239524,
-          "cagr": -0.12312145054457335,
-          "sharpe_ratio": -2.186610245909704,
+          "final_equity": 706554.1610591696,
+          "cumulative_return": -0.29344583894083043,
+          "cagr": -0.12311109364172423,
+          "sharpe_ratio": -2.1864422263452474,
           "max_drawdown": 0.2973243979419435,
           "total_days": 661,
           "active_days": 661,
           "win_rate": 0.4341906202723147,
-          "profit_factor": 0.6377594865592454,
-          "avg_trade_bps": -5.183700708060888
+          "profit_factor": 0.6377768562940049,
+          "avg_trade_bps": -5.183230470261162
         },
         "trade_logs": [
           {
@@ -278743,15 +278739,15 @@
             "long_picks": [
               "9766.T",
               "6758.T",
-              "5802.T",
               "8035.T",
+              "8053.T",
               "8002.T"
             ],
             "short_picks": [],
-            "gross_return": -0.003929674873384217,
-            "net_return": -0.0046796748733842165,
-            "pnl": -3321.8858466797515,
-            "equity": 706532.0968676048,
+            "gross_return": -0.0038985921548223418,
+            "net_return": -0.004648592154822342,
+            "pnl": -3299.821655115017,
+            "equity": 706554.1610591696,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -278759,17 +278755,17 @@
           {
             "date": "2026-12-16",
             "long_picks": [
+              "3382.T",
               "5802.T",
-              "6758.T",
-              "9766.T",
-              "7267.T",
-              "8411.T"
+              "9433.T",
+              "8053.T",
+              "7011.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 706532.0968676048,
+            "equity": 706554.1610591696,
             "is_pending": true
           }
         ],
@@ -281416,11 +281412,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 706532.0968676048
+            "equity": 706554.1610591696
           },
           {
             "date": "2026-12-16",
-            "equity": 706532.0968676048
+            "equity": 706554.1610591696
           }
         ]
       },
@@ -281429,16 +281425,16 @@
           "strategy_name": "elite_top2_long",
           "cost_bps": 30.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1150354.1763639664,
-          "cumulative_return": 0.15035417636396642,
-          "cagr": 0.05440486966614988,
-          "sharpe_ratio": 0.46349655765250414,
+          "final_equity": 1151024.5328892507,
+          "cumulative_return": 0.15102453288925077,
+          "cagr": 0.05463721906685848,
+          "sharpe_ratio": 0.46516118185656885,
           "max_drawdown": 0.1488888515338654,
           "total_days": 661,
           "active_days": 471,
           "win_rate": 0.47770700636942676,
-          "profit_factor": 1.1048584359022913,
-          "avg_trade_bps": 3.464468860038459
+          "profit_factor": 1.1053752132187828,
+          "avg_trade_bps": 3.476812292947653
         },
         "trade_logs": [
           {
@@ -290516,13 +290512,13 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [],
-            "gross_return": -0.0019203785915091966,
-            "net_return": -0.0023399074530388968,
-            "pnl": -2698.0354641997105,
-            "equity": 1150354.1763639664,
+            "gross_return": -0.0014528517539787063,
+            "net_return": -0.0017585317630158265,
+            "pnl": -2027.6789389154833,
+            "equity": 1151024.5328892507,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -290530,13 +290526,14 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1150354.1763639664,
+            "equity": 1151024.5328892507,
             "is_pending": true
           }
         ],
@@ -293183,11 +293180,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1150354.1763639664
+            "equity": 1151024.5328892507
           },
           {
             "date": "2026-12-16",
-            "equity": 1150354.1763639664
+            "equity": 1151024.5328892507
           }
         ]
       },
@@ -293196,16 +293193,16 @@
           "strategy_name": "long_short_spread",
           "cost_bps": 30.0,
           "initial_capital": 1000000.0,
-          "final_equity": 370705.8155446551,
-          "cumulative_return": -0.6292941844553449,
-          "cagr": -0.3129307227810427,
-          "sharpe_ratio": -2.107067782679104,
+          "final_equity": 370483.49332255276,
+          "cumulative_return": -0.6295165066774473,
+          "cagr": -0.31308659673317074,
+          "sharpe_ratio": -2.108684059567207,
           "max_drawdown": 0.6390546473796903,
           "total_days": 661,
           "active_days": 660,
           "win_rate": 0.3515151515151515,
-          "profit_factor": 0.6246144532337472,
-          "avg_trade_bps": -14.441697456782885
+          "profit_factor": 0.6244818339422241,
+          "avg_trade_bps": -14.450921999462347
         },
         "trade_logs": [
           {
@@ -304706,16 +304703,15 @@
             "date": "2026-12-15",
             "long_picks": [
               "6758.T",
-              "5802.T"
+              "8053.T"
             ],
             "short_picks": [
-              "8316.T",
               "8306.T"
             ],
-            "gross_return": 0.018161887952070965,
-            "net_return": 0.015161887952070966,
-            "pnl": 5536.653912222632,
-            "equity": 370705.8155446551,
+            "gross_return": 0.017553068135226585,
+            "net_return": 0.014553068135226586,
+            "pnl": 5314.331690120359,
+            "equity": 370483.49332255276,
             "systemic_fragility": 0.997080250207608,
             "market_vol_20": 0.028591318160912933,
             "is_pending": false
@@ -304724,16 +304720,15 @@
             "date": "2026-12-16",
             "long_picks": [
               "5802.T",
-              "6758.T"
+              "9433.T"
             ],
             "short_picks": [
-              "8316.T",
-              "9104.T"
+              "8316.T"
             ],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 370705.8155446551,
+            "equity": 370483.49332255276,
             "is_pending": true
           }
         ],
@@ -307380,11 +307375,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 370705.8155446551
+            "equity": 370483.49332255276
           },
           {
             "date": "2026-12-16",
-            "equity": 370705.8155446551
+            "equity": 370483.49332255276
           }
         ]
       },
@@ -318072,7 +318067,7 @@
           {
             "date": "2026-12-16",
             "long_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "execution_tactic": "NO_PICKS",
             "short_picks": [],
@@ -320739,16 +320734,16 @@
           "strategy_name": "dual_shift_compound",
           "cost_bps": 30.0,
           "initial_capital": 1000000.0,
-          "final_equity": 1344247.2594663296,
-          "cumulative_return": 0.3442472594663295,
-          "cagr": 0.1183885780955003,
-          "sharpe_ratio": 0.8898046985158723,
+          "final_equity": 1344481.877965412,
+          "cumulative_return": 0.3444818779654122,
+          "cagr": 0.11846240094433602,
+          "sharpe_ratio": 0.8902930430386744,
           "max_drawdown": 0.13084339175438575,
           "total_days": 661,
           "active_days": 482,
           "win_rate": 0.4730290456431535,
-          "profit_factor": 1.2442468233102073,
-          "avg_trade_bps": 6.640670850021741
+          "profit_factor": 1.2444539802685353,
+          "avg_trade_bps": 6.6442893709140005
         },
         "trade_logs": [
           {
@@ -330574,31 +330569,32 @@
           {
             "date": "2026-12-15",
             "long_picks": [
-              "5802.T"
+              "8053.T"
             ],
             "intraday_picks": [],
             "short_picks": [],
-            "overnight_return": -0.000701972235911669,
+            "overnight_return": -0.0005275595289047479,
             "intraday_return": 0.0,
-            "gross_return": 0.0022980277640883813,
-            "net_return": -0.0007019722359116187,
-            "pnl": -944.2871176849891,
-            "equity": 1344247.2594663296,
+            "gross_return": 0.0024724404710952915,
+            "net_return": -0.0005275595289047086,
+            "pnl": -709.6686186024591,
+            "equity": 1344481.877965412,
             "is_pending": false
           },
           {
             "date": "2026-12-16",
             "long_picks": [
-              "5802.T"
+              "5802.T",
+              "8053.T"
             ],
             "intraday_picks": [
-              "8411.T"
+              "6857.T"
             ],
             "short_picks": [],
             "gross_return": 0.0,
             "net_return": 0.0,
             "pnl": 0.0,
-            "equity": 1344247.2594663296,
+            "equity": 1344481.877965412,
             "is_pending": true
           }
         ],
@@ -333245,11 +333241,11 @@
           },
           {
             "date": "2026-12-15",
-            "equity": 1344247.2594663296
+            "equity": 1344481.877965412
           },
           {
             "date": "2026-12-16",
-            "equity": 1344247.2594663296
+            "equity": 1344481.877965412
           }
         ]
       }
@@ -333260,46 +333256,46 @@
       "strategy_name": "q5_equal_weight",
       "cost_bps": 20.0,
       "initial_capital": 1000000.0,
-      "final_equity": 882167.5786969417,
-      "cumulative_return": -0.11783242130305827,
-      "cagr": -0.126882664615786,
-      "sharpe_ratio": -0.8608048832753099,
+      "final_equity": 882195.1208663706,
+      "cumulative_return": -0.11780487913362936,
+      "cagr": -0.12685316283372505,
+      "sharpe_ratio": -0.8605785447358694,
       "max_drawdown": 0.17609935160230458,
       "total_days": 231,
       "active_days": 231,
       "win_rate": 0.4588744588744589,
-      "profit_factor": 0.8037116318761873,
-      "avg_trade_bps": -4.998701973929559
+      "profit_factor": 0.8037485082397442,
+      "avg_trade_bps": -4.997356401697443
     },
     "elite_top2_long": {
       "strategy_name": "elite_top2_long",
       "cost_bps": 20.0,
       "initial_capital": 1000000.0,
-      "final_equity": 965857.4842415618,
-      "cumulative_return": -0.034142515758438186,
-      "cagr": -0.03689833999648118,
-      "sharpe_ratio": -0.16580688651125808,
+      "final_equity": 967020.4885405041,
+      "cumulative_return": -0.03297951145949585,
+      "cagr": -0.03564320647513264,
+      "sharpe_ratio": -0.157478947838717,
       "max_drawdown": 0.1452005674348541,
       "total_days": 231,
       "active_days": 181,
       "win_rate": 0.4861878453038674,
-      "profit_factor": 0.9421264270973272,
-      "avg_trade_bps": -1.3125246816975726
+      "profit_factor": 0.9439873667020671,
+      "avg_trade_bps": -1.2463216756874642
     },
     "long_short_spread": {
       "strategy_name": "long_short_spread",
       "cost_bps": 20.0,
       "initial_capital": 1000000.0,
-      "final_equity": 819956.3873096671,
-      "cumulative_return": -0.18004361269033298,
-      "cagr": -0.19332248929670837,
-      "sharpe_ratio": -1.0202845081695433,
+      "final_equity": 819465.1213967638,
+      "cumulative_return": -0.18053487860323614,
+      "cagr": -0.19384553923238623,
+      "sharpe_ratio": -1.0240146315721343,
       "max_drawdown": 0.2524769009151416,
       "total_days": 231,
       "active_days": 231,
       "win_rate": 0.46320346320346323,
-      "profit_factor": 0.7990514864779168,
-      "avg_trade_bps": -7.8480171535522425
+      "profit_factor": 0.7985031795790113,
+      "avg_trade_bps": -7.87437298977927
     },
     "intraday_top1_long": {
       "strategy_name": "intraday_top1_long",
@@ -333320,16 +333316,16 @@
       "strategy_name": "dual_shift_compound",
       "cost_bps": 20.0,
       "initial_capital": 1000000.0,
-      "final_equity": 1135660.7413680803,
-      "cumulative_return": 0.13566074136808015,
-      "cagr": 0.14760616103722635,
-      "sharpe_ratio": 0.8282182896742672,
+      "final_equity": 1136524.8021645516,
+      "cumulative_return": 0.13652480216455154,
+      "cagr": 0.14855115748027403,
+      "sharpe_ratio": 0.832673553710713,
       "max_drawdown": 0.08402789035713884,
       "total_days": 231,
       "active_days": 185,
       "win_rate": 0.4756756756756757,
-      "profit_factor": 1.2162485779451042,
-      "avg_trade_bps": 7.734283778188303
+      "profit_factor": 1.2179260848143558,
+      "avg_trade_bps": 7.775284194445577
     }
   },
   "ticker_contribution_2026": [
@@ -333337,8 +333333,8 @@
       "ticker": "5802.T",
       "name": "住友電気工業",
       "sector": "AIインフラ・電線",
-      "profit_jpy": 366752.9106184409,
-      "trades": 26
+      "profit_jpy": 378402.7124925421,
+      "trades": 25
     },
     {
       "ticker": "9983.T",
@@ -333351,8 +333347,8 @@
       "ticker": "8053.T",
       "name": "住友商事",
       "sector": "総合商社",
-      "profit_jpy": 51522.73196441909,
-      "trades": 28
+      "profit_jpy": 39472.692762317805,
+      "trades": 29
     },
     {
       "ticker": "8750.T",
@@ -333402,39 +333398,39 @@
     "strategies": {
       "q5_equal_weight": {
         "long_picks": [
+          "3382.T",
           "5802.T",
-          "6758.T",
-          "9766.T",
-          "7267.T",
-          "8411.T"
+          "9433.T",
+          "8053.T",
+          "7011.T"
         ],
         "intraday_picks": [],
         "short_picks": [],
-        "equity": 817951.6372451078
+        "equity": 817977.1745275037
       },
       "elite_top2_long": {
         "long_picks": [
-          "5802.T"
+          "5802.T",
+          "8053.T"
         ],
         "intraday_picks": [],
         "short_picks": [],
-        "equity": 1480995.4038696254
+        "equity": 1482301.3611565204
       },
       "long_short_spread": {
         "long_picks": [
           "5802.T",
-          "6758.T"
+          "9433.T"
         ],
         "intraday_picks": [],
         "short_picks": [
-          "8316.T",
-          "9104.T"
+          "8316.T"
         ],
-        "equity": 711209.644930192
+        "equity": 710783.5331748722
       },
       "intraday_top1_long": {
         "long_picks": [
-          "8411.T"
+          "6857.T"
         ],
         "intraday_picks": [],
         "short_picks": [],
@@ -333442,13 +333438,14 @@
       },
       "dual_shift_compound": {
         "long_picks": [
-          "5802.T"
+          "5802.T",
+          "8053.T"
         ],
         "intraday_picks": [
-          "8411.T"
+          "6857.T"
         ],
         "short_picks": [],
-        "equity": 1698770.2890979655
+        "equity": 1699218.5668863698
       }
     }
   }
