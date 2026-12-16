@@ -1,50 +1,50 @@
 {
   "metrics": {
-    "accuracy": 0.5128205128205128,
-    "f1": 0.6779661016949152,
-    "auc": 0.45717516447368417,
+    "accuracy": 0.5112179487179487,
+    "f1": 0.6765641569459173,
+    "auc": 0.4767511177347243,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5134,
+      "max_p": 0.5136,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（陰線・下落警戒）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5134,
-      "max_p": 0.5157,
+      "min_p": 0.5136,
+      "max_p": 0.5175,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（弱気）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5157,
-      "max_p": 0.5201,
+      "min_p": 0.5175,
+      "max_p": 0.5203,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（中立・推移注視）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5201,
-      "max_p": 0.5244,
+      "min_p": 0.5203,
+      "max_p": 0.5243,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（堅調）"
+      "historical_win_rate": 0.584,
+      "description": "実績ギャップアップ率 58.4%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5244,
+      "min_p": 0.5243,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -131,23 +131,15 @@
   ],
   "top_features": [
     {
-      "feature": "high_low_range",
-      "importance": 2.0
-    },
-    {
-      "feature": "usdjpy_close_vs_ma_25",
-      "importance": 2.0
-    },
-    {
       "feature": "byd_return_1d",
-      "importance": 2.0
-    },
-    {
-      "feature": "macro_sox_relative_return",
-      "importance": 2.0
+      "importance": 3.0
     },
     {
       "feature": "ml4at_alpha_12",
+      "importance": 3.0
+    },
+    {
+      "feature": "macro_nvda_relative_return",
       "importance": 2.0
     },
     {
@@ -163,11 +155,19 @@
       "importance": 1.0
     },
     {
+      "feature": "high_low_range",
+      "importance": 1.0
+    },
+    {
       "feature": "rsi_14",
       "importance": 1.0
     },
     {
       "feature": "bb_squeeze",
+      "importance": 1.0
+    },
+    {
+      "feature": "sector_relative_strength",
       "importance": 1.0
     }
   ]

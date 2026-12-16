@@ -1,55 +1,55 @@
 {
   "metrics": {
-    "accuracy": 0.49198717948717946,
-    "f1": 0.12672176308539945,
-    "auc": 0.5275409092315148,
+    "accuracy": 0.4983974358974359,
+    "f1": 0.14713896457765668,
+    "auc": 0.5290043290043289,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4789,
+      "max_p": 0.4811,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4789,
-      "max_p": 0.4844,
+      "min_p": 0.4811,
+      "max_p": 0.4846,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（弱気）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4844,
-      "max_p": 0.4868,
+      "min_p": 0.4846,
+      "max_p": 0.487,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.496,
-      "description": "実績ギャップアップ率 49.6%（中立・推移注視）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4868,
-      "max_p": 0.4913,
+      "min_p": 0.487,
+      "max_p": 0.4917,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（堅調）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4914,
+      "min_p": 0.4917,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.528,
-      "description": "実績ギャップアップ率 52.8%（最高勝率群）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,10 +131,6 @@
   ],
   "top_features": [
     {
-      "feature": "ml4at_alpha_101",
-      "importance": 6.0
-    },
-    {
       "feature": "ml4at_alpha_12",
       "importance": 6.0
     },
@@ -144,6 +140,10 @@
     },
     {
       "feature": "usdjpy_return_1d",
+      "importance": 4.0
+    },
+    {
+      "feature": "ml4at_alpha_101",
       "importance": 4.0
     },
     {

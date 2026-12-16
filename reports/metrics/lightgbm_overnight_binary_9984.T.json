@@ -2,54 +2,54 @@
   "metrics": {
     "accuracy": 0.5448717948717948,
     "f1": 0.7053941908713693,
-    "auc": 0.5143330571665286,
+    "auc": 0.5150528169014084,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5201,
+      "max_p": 0.5203,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.576,
-      "description": "実績ギャップアップ率 57.6%（陰線・下落警戒）"
+      "historical_win_rate": 0.568,
+      "description": "実績ギャップアップ率 56.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5201,
-      "max_p": 0.5215,
+      "min_p": 0.5203,
+      "max_p": 0.5224,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.392,
-      "description": "実績ギャップアップ率 39.2%（弱気）"
+      "historical_win_rate": 0.416,
+      "description": "実績ギャップアップ率 41.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5215,
-      "max_p": 0.5244,
+      "min_p": 0.5224,
+      "max_p": 0.5246,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5248,
-      "max_p": 0.5277,
+      "min_p": 0.5246,
+      "max_p": 0.5274,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（堅調）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5277,
+      "min_p": 0.5274,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（最高勝率群）"
+      "historical_win_rate": 0.56,
+      "description": "実績ギャップアップ率 56.0%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -151,12 +151,8 @@
       "importance": 2.0
     },
     {
-      "feature": "jump_ratio_5d",
+      "feature": "macro_nvda_relative_return",
       "importance": 2.0
-    },
-    {
-      "feature": "close_location_value",
-      "importance": 1.0
     },
     {
       "feature": "intraday_return",
@@ -168,6 +164,10 @@
     },
     {
       "feature": "rsi_14",
+      "importance": 1.0
+    },
+    {
+      "feature": "volatility_20",
       "importance": 1.0
     }
   ]

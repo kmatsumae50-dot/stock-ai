@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.5336538461538461,
-    "f1": 0.5388272583201268,
-    "auc": 0.5141067442889028,
+    "accuracy": 0.5080128205128205,
+    "f1": 0.4942339373970346,
+    "auc": 0.5118901905927611,
     "rows": 624
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4937,
+      "max_p": 0.4966,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.52,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4946,
-      "max_p": 0.4985,
+      "min_p": 0.4966,
+      "max_p": 0.4978,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（弱気）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4985,
-      "max_p": 0.5019,
+      "min_p": 0.4978,
+      "max_p": 0.5012,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（中立・推移注視）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5019,
-      "max_p": 0.5047,
+      "min_p": 0.5012,
+      "max_p": 0.506,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（堅調）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5047,
+      "min_p": 0.506,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.48,
-      "description": "実績ギャップアップ率 48.0%（最高勝率群）"
+      "historical_win_rate": 0.472,
+      "description": "実績ギャップアップ率 47.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,15 +135,15 @@
       "importance": 4.0
     },
     {
+      "feature": "close_vs_ma_5",
+      "importance": 2.0
+    },
+    {
       "feature": "volatility_20",
       "importance": 2.0
     },
     {
       "feature": "afml_fracdiff_vol_d04",
-      "importance": 2.0
-    },
-    {
-      "feature": "ml4at_alpha_06",
       "importance": 2.0
     },
     {
@@ -163,11 +163,11 @@
       "importance": 1.0
     },
     {
-      "feature": "close_vs_ma_5",
+      "feature": "close_vs_ma_25",
       "importance": 1.0
     },
     {
-      "feature": "volume_change_1d",
+      "feature": "vol_adjusted_momentum_5d",
       "importance": 1.0
     }
   ]
