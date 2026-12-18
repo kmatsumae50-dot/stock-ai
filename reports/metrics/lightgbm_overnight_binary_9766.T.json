@@ -1,33 +1,33 @@
 {
   "metrics": {
-    "accuracy": 0.4896,
-    "f1": 0.40150093808630394,
-    "auc": 0.49840186858442437,
+    "accuracy": 0.4912,
+    "f1": 0.4175824175824176,
+    "auc": 0.4982120901639345,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4729,
+      "max_p": 0.4701,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.48,
-      "description": "実績ギャップアップ率 48.0%（陰線・下落警戒）"
+      "historical_win_rate": 0.448,
+      "description": "実績ギャップアップ率 44.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4729,
-      "max_p": 0.4852,
+      "min_p": 0.4701,
+      "max_p": 0.4846,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（弱気）"
+      "historical_win_rate": 0.472,
+      "description": "実績ギャップアップ率 47.2%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4852,
-      "max_p": 0.4988,
+      "min_p": 0.4846,
+      "max_p": 0.4971,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.464,
@@ -35,8 +35,8 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4989,
-      "max_p": 0.5124,
+      "min_p": 0.4974,
+      "max_p": 0.514,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.52,
@@ -44,12 +44,12 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5124,
+      "min_p": 0.5141,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.496,
-      "description": "実績ギャップアップ率 49.6%（最高勝率群）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -132,26 +132,26 @@
   "top_features": [
     {
       "feature": "afml_fracdiff_vol_d04",
-      "importance": 16.0
-    },
-    {
-      "feature": "afml_fracdiff_zscore_20",
-      "importance": 13.0
-    },
-    {
-      "feature": "rsi_14",
-      "importance": 12.0
-    },
-    {
-      "feature": "bb_squeeze",
-      "importance": 12.0
-    },
-    {
-      "feature": "afml_fracdiff_close_d04",
-      "importance": 12.0
+      "importance": 17.0
     },
     {
       "feature": "chan_hurst_20d",
+      "importance": 14.0
+    },
+    {
+      "feature": "afml_fracdiff_close_d04",
+      "importance": 13.0
+    },
+    {
+      "feature": "volume_surge_5d",
+      "importance": 12.0
+    },
+    {
+      "feature": "macro_nvda_relative_return",
+      "importance": 12.0
+    },
+    {
+      "feature": "ml4at_alpha_12",
       "importance": 12.0
     },
     {
@@ -159,16 +159,16 @@
       "importance": 11.0
     },
     {
-      "feature": "volume_surge_5d",
+      "feature": "bb_squeeze",
       "importance": 11.0
     },
     {
-      "feature": "sector_volatility",
-      "importance": 10.0
+      "feature": "tesla_return_1d",
+      "importance": 11.0
     },
     {
-      "feature": "macro_nvda_relative_return",
-      "importance": 10.0
+      "feature": "afml_fracdiff_zscore_20",
+      "importance": 11.0
     }
   ]
 }

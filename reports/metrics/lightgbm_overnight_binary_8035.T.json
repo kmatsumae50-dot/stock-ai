@@ -1,50 +1,50 @@
 {
   "metrics": {
-    "accuracy": 0.5376,
-    "f1": 0.6992715920915713,
-    "auc": 0.46722071181413755,
+    "accuracy": 0.5392,
+    "f1": 0.7006237006237006,
+    "auc": 0.48093883943290466,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5188,
+      "max_p": 0.5172,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.44,
-      "description": "実績ギャップアップ率 44.0%（陰線・下落警戒）"
+      "historical_win_rate": 0.416,
+      "description": "実績ギャップアップ率 41.6%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5188,
-      "max_p": 0.5199,
+      "min_p": 0.5172,
+      "max_p": 0.5198,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.424,
-      "description": "実績ギャップアップ率 42.4%（弱気）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5199,
-      "max_p": 0.5199,
+      "min_p": 0.5198,
+      "max_p": 0.5225,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（中立・推移注視）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5199,
-      "max_p": 0.525,
+      "min_p": 0.5225,
+      "max_p": 0.5239,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.584,
-      "description": "実績ギャップアップ率 58.4%（堅調）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.525,
+      "min_p": 0.5239,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -131,11 +131,15 @@
   ],
   "top_features": [
     {
-      "feature": "intraday_return",
+      "feature": "volume_surge_5d",
       "importance": 3.0
     },
     {
-      "feature": "volume_surge_5d",
+      "feature": "macd",
+      "importance": 3.0
+    },
+    {
+      "feature": "vol_adjusted_momentum_1d",
       "importance": 2.0
     },
     {
@@ -147,10 +151,6 @@
       "importance": 2.0
     },
     {
-      "feature": "byd_return_1d",
-      "importance": 2.0
-    },
-    {
       "feature": "nvda_return_1d",
       "importance": 2.0
     },
@@ -159,15 +159,15 @@
       "importance": 2.0
     },
     {
-      "feature": "chan_kalman_slope",
+      "feature": "ml4at_alpha_06",
       "importance": 2.0
     },
     {
-      "feature": "return_1d",
-      "importance": 1.0
+      "feature": "ml4at_alpha_44",
+      "importance": 2.0
     },
     {
-      "feature": "vol_adjusted_momentum_1d",
+      "feature": "close_vs_ma_5",
       "importance": 1.0
     }
   ]

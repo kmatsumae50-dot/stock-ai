@@ -2,32 +2,32 @@
   "metrics": {
     "accuracy": 0.5056,
     "f1": 0.0,
-    "auc": 0.49422391544795374,
+    "auc": 0.49264163696694113,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4587,
+      "max_p": 0.4598,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4587,
-      "max_p": 0.4632,
+      "min_p": 0.4598,
+      "max_p": 0.4626,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（弱気）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4632,
-      "max_p": 0.4646,
+      "min_p": 0.4626,
+      "max_p": 0.4659,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.528,
@@ -35,21 +35,21 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4646,
-      "max_p": 0.4683,
+      "min_p": 0.4659,
+      "max_p": 0.4678,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（堅調）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4691,
+      "min_p": 0.4678,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（最高勝率群）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -143,11 +143,19 @@
       "importance": 2.0
     },
     {
+      "feature": "volume_surge_5d",
+      "importance": 2.0
+    },
+    {
       "feature": "intraday_range_ratio",
       "importance": 2.0
     },
     {
       "feature": "nvda_return_1d",
+      "importance": 2.0
+    },
+    {
+      "feature": "macro_nvda_relative_return",
       "importance": 2.0
     },
     {
@@ -160,14 +168,6 @@
     },
     {
       "feature": "high_low_range",
-      "importance": 1.0
-    },
-    {
-      "feature": "vol_adjusted_momentum_5d",
-      "importance": 1.0
-    },
-    {
-      "feature": "volume_surge_5d",
       "importance": 1.0
     }
   ]

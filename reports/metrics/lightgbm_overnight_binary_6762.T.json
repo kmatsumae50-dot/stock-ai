@@ -2,32 +2,32 @@
   "metrics": {
     "accuracy": 0.512,
     "f1": 0.6772486772486772,
-    "auc": 0.477576844262295,
+    "auc": 0.49586065573770494,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5136,
+      "max_p": 0.5137,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（陰線・下落警戒）"
+      "historical_win_rate": 0.496,
+      "description": "実績ギャップアップ率 49.6%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5136,
-      "max_p": 0.5175,
+      "min_p": 0.5137,
+      "max_p": 0.518,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.48,
-      "description": "実績ギャップアップ率 48.0%（弱気）"
+      "historical_win_rate": 0.496,
+      "description": "実績ギャップアップ率 49.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5175,
-      "max_p": 0.5203,
+      "min_p": 0.518,
+      "max_p": 0.5199,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.52,
@@ -35,12 +35,12 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5203,
+      "min_p": 0.5205,
       "max_p": 0.5243,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.584,
-      "description": "実績ギャップアップ率 58.4%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
@@ -48,8 +48,8 @@
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.464,
-      "description": "実績ギャップアップ率 46.4%（最高勝率群）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,24 +135,24 @@
       "importance": 3.0
     },
     {
-      "feature": "ml4at_alpha_12",
-      "importance": 3.0
-    },
-    {
       "feature": "macro_nvda_relative_return",
       "importance": 2.0
     },
     {
-      "feature": "ml4at_alpha_44",
+      "feature": "afml_fracdiff_zscore_20",
       "importance": 2.0
     },
     {
-      "feature": "close_location_value",
-      "importance": 1.0
+      "feature": "ml4at_alpha_12",
+      "importance": 2.0
     },
     {
-      "feature": "return_1d",
-      "importance": 1.0
+      "feature": "ml4at_alpha_54",
+      "importance": 2.0
+    },
+    {
+      "feature": "insider_stealth_accumulation_10d",
+      "importance": 2.0
     },
     {
       "feature": "high_low_range",
