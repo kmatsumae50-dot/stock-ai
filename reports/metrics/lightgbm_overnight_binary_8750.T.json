@@ -1,55 +1,55 @@
 {
   "metrics": {
-    "accuracy": 0.5016233766233766,
-    "f1": 0.5438335809806835,
-    "auc": 0.5141397935718488,
+    "accuracy": 0.5048701298701299,
+    "f1": 0.5573294629898403,
+    "auc": 0.5037702550938553,
     "rows": 616
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4929,
+      "max_p": 0.4927,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5323,
-      "description": "実績ギャップアップ率 53.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.5242,
+      "description": "実績ギャップアップ率 52.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.493,
-      "max_p": 0.4987,
+      "min_p": 0.4928,
+      "max_p": 0.4983,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.4553,
-      "description": "実績ギャップアップ率 45.5%（弱気）"
+      "historical_win_rate": 0.4715,
+      "description": "実績ギャップアップ率 47.2%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4988,
-      "max_p": 0.5031,
+      "min_p": 0.4983,
+      "max_p": 0.5022,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.5203,
-      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
+      "historical_win_rate": 0.5366,
+      "description": "実績ギャップアップ率 53.7%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5031,
-      "max_p": 0.5095,
+      "min_p": 0.5024,
+      "max_p": 0.5079,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.5935,
-      "description": "実績ギャップアップ率 59.3%（堅調）"
+      "historical_win_rate": 0.5528,
+      "description": "実績ギャップアップ率 55.3%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5096,
+      "min_p": 0.5079,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.4878,
-      "description": "実績ギャップアップ率 48.8%（最高勝率群）"
+      "historical_win_rate": 0.5122,
+      "description": "実績ギャップアップ率 51.2%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -136,11 +136,11 @@
     },
     {
       "feature": "tesla_return_1d",
-      "importance": 6.0
+      "importance": 5.0
     },
     {
       "feature": "macro_sox_relative_return",
-      "importance": 6.0
+      "importance": 5.0
     },
     {
       "feature": "usdjpy_return_1d",
@@ -151,11 +151,11 @@
       "importance": 4.0
     },
     {
-      "feature": "jump_ratio_20d",
-      "importance": 4.0
+      "feature": "close_vs_ma_5",
+      "importance": 3.0
     },
     {
-      "feature": "close_vs_ma_5",
+      "feature": "macd_signal",
       "importance": 3.0
     },
     {

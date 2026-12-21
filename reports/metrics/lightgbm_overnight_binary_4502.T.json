@@ -1,50 +1,50 @@
 {
   "metrics": {
-    "accuracy": 0.5088,
-    "f1": 0.4942339373970346,
-    "auc": 0.513901133824042,
+    "accuracy": 0.544,
+    "f1": 0.5648854961832062,
+    "auc": 0.5310128788810958,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4964,
+      "max_p": 0.494,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（陰線・下落警戒）"
+      "historical_win_rate": 0.528,
+      "description": "実績ギャップアップ率 52.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4964,
-      "max_p": 0.4976,
+      "min_p": 0.494,
+      "max_p": 0.4987,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（弱気）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4976,
-      "max_p": 0.501,
+      "min_p": 0.4987,
+      "max_p": 0.5003,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
+      "historical_win_rate": 0.504,
+      "description": "実績ギャップアップ率 50.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.501,
-      "max_p": 0.5059,
+      "min_p": 0.5003,
+      "max_p": 0.506,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（堅調）"
+      "historical_win_rate": 0.472,
+      "description": "実績ギャップアップ率 47.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5059,
+      "min_p": 0.506,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -135,7 +135,11 @@
       "importance": 4.0
     },
     {
-      "feature": "close_vs_ma_5",
+      "feature": "nvda_return_1d",
+      "importance": 3.0
+    },
+    {
+      "feature": "return_1d",
       "importance": 2.0
     },
     {
@@ -147,7 +151,7 @@
       "importance": 2.0
     },
     {
-      "feature": "chan_ou_halflife_20d",
+      "feature": "jump_ratio_5d",
       "importance": 2.0
     },
     {
@@ -155,15 +159,11 @@
       "importance": 1.0
     },
     {
-      "feature": "return_1d",
-      "importance": 1.0
-    },
-    {
       "feature": "close_position",
       "importance": 1.0
     },
     {
-      "feature": "close_vs_ma_25",
+      "feature": "close_vs_ma_5",
       "importance": 1.0
     },
     {
