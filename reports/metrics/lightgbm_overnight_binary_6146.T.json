@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.4992,
-    "f1": 0.1741424802110818,
-    "auc": 0.5261524549396799,
+    "accuracy": 0.504,
+    "f1": 0.18848167539267016,
+    "auc": 0.5257362763836653,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4815,
+      "max_p": 0.482,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.488,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4818,
-      "max_p": 0.4836,
+      "min_p": 0.482,
+      "max_p": 0.4838,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（弱気）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4836,
-      "max_p": 0.4893,
+      "min_p": 0.4838,
+      "max_p": 0.4895,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（中立・推移注視）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4896,
-      "max_p": 0.4937,
+      "min_p": 0.4895,
+      "max_p": 0.4932,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（堅調）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4937,
+      "min_p": 0.4932,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（最高勝率群）"
+      "historical_win_rate": 0.576,
+      "description": "実績ギャップアップ率 57.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,12 +131,12 @@
   ],
   "top_features": [
     {
-      "feature": "ml4at_alpha_12",
+      "feature": "sector_volatility",
       "importance": 5.0
     },
     {
-      "feature": "sector_volatility",
-      "importance": 4.0
+      "feature": "ml4at_alpha_12",
+      "importance": 5.0
     },
     {
       "feature": "usdjpy_return_1d",

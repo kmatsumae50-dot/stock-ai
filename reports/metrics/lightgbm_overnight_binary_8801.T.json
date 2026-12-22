@@ -1,42 +1,42 @@
 {
   "metrics": {
-    "accuracy": 0.5456,
-    "f1": 0.6141304347826086,
-    "auc": 0.5394955654101995,
+    "accuracy": 0.5424,
+    "f1": 0.6246719160104987,
+    "auc": 0.5360788219830773,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4975,
+      "max_p": 0.497,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.528,
-      "description": "実績ギャップアップ率 52.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.488,
+      "description": "実績ギャップアップ率 48.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4975,
-      "max_p": 0.5018,
+      "min_p": 0.497,
+      "max_p": 0.5011,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（弱気）"
+      "historical_win_rate": 0.568,
+      "description": "実績ギャップアップ率 56.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5018,
-      "max_p": 0.5045,
+      "min_p": 0.5011,
+      "max_p": 0.5043,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4758,
-      "description": "実績ギャップアップ率 47.6%（中立・推移注視）"
+      "historical_win_rate": 0.4839,
+      "description": "実績ギャップアップ率 48.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5045,
-      "max_p": 0.5083,
+      "min_p": 0.5043,
+      "max_p": 0.5081,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.6,
@@ -44,7 +44,7 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5083,
+      "min_p": 0.5081,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -132,7 +132,11 @@
   "top_features": [
     {
       "feature": "usdjpy_close_vs_ma_25",
-      "importance": 4.0
+      "importance": 3.0
+    },
+    {
+      "feature": "chan_hurst_20d",
+      "importance": 3.0
     },
     {
       "feature": "volatility_20",
@@ -140,10 +144,6 @@
     },
     {
       "feature": "macro_tnx_rate_shock",
-      "importance": 2.0
-    },
-    {
-      "feature": "chan_hurst_20d",
       "importance": 2.0
     },
     {
