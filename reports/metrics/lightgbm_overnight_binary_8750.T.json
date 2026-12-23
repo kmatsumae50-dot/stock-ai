@@ -1,8 +1,8 @@
 {
   "metrics": {
-    "accuracy": 0.5178571428571429,
-    "f1": 0.5857740585774058,
-    "auc": 0.502317490901306,
+    "accuracy": 0.5194805194805194,
+    "f1": 0.5877437325905293,
+    "auc": 0.5042424177495902,
     "rows": 616
   },
   "quantile_cutoffs": [
@@ -48,8 +48,8 @@
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.5528,
-      "description": "実績ギャップアップ率 55.3%（最高勝率群）"
+      "historical_win_rate": 0.5484,
+      "description": "実績ギャップアップ率 54.8%（最高勝率群）"
     }
   ],
   "feature_columns": [

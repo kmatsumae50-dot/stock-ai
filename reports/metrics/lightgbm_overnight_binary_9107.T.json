@@ -1,8 +1,8 @@
 {
   "metrics": {
-    "accuracy": 0.424,
+    "accuracy": 0.4224,
     "f1": 0.0,
-    "auc": 0.46986897274633116,
+    "auc": 0.47075148996894145,
     "rows": 625
   },
   "quantile_cutoffs": [
@@ -12,8 +12,8 @@
       "max_p": 0.4593,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.424,
-      "description": "実績ギャップアップ率 42.4%（陰線・下落警戒）"
+      "historical_win_rate": 0.4286,
+      "description": "実績ギャップアップ率 42.9%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
@@ -21,8 +21,8 @@
       "max_p": 0.4647,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（弱気）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（弱気）"
     },
     {
       "quantile": "Q3",

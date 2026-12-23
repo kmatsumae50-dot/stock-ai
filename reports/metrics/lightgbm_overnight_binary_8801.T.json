@@ -30,8 +30,8 @@
       "max_p": 0.5043,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4839,
-      "description": "実績ギャップアップ率 48.4%（中立・推移注視）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
@@ -39,8 +39,8 @@
       "max_p": 0.5081,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.6,
-      "description": "実績ギャップアップ率 60.0%（堅調）"
+      "historical_win_rate": 0.608,
+      "description": "実績ギャップアップ率 60.8%（堅調）"
     },
     {
       "quantile": "Q5",
