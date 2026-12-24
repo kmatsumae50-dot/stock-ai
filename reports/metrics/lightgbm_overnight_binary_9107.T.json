@@ -1,50 +1,50 @@
 {
   "metrics": {
-    "accuracy": 0.4224,
+    "accuracy": 0.424,
     "f1": 0.0,
-    "auc": 0.47075148996894145,
+    "auc": 0.48637316561844873,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4593,
+      "max_p": 0.4597,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.4286,
-      "description": "実績ギャップアップ率 42.9%（陰線・下落警戒）"
+      "historical_win_rate": 0.4127,
+      "description": "実績ギャップアップ率 41.3%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4593,
-      "max_p": 0.4647,
+      "min_p": 0.4597,
+      "max_p": 0.4635,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（弱気）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4647,
-      "max_p": 0.4654,
+      "min_p": 0.4635,
+      "max_p": 0.466,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.464,
-      "description": "実績ギャップアップ率 46.4%（中立・推移注視）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4654,
-      "max_p": 0.4714,
+      "min_p": 0.4661,
+      "max_p": 0.4716,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.568,
-      "description": "実績ギャップアップ率 56.8%（堅調）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4714,
+      "min_p": 0.4716,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -139,10 +139,6 @@
       "importance": 2.0
     },
     {
-      "feature": "intraday_range_ratio",
-      "importance": 2.0
-    },
-    {
       "feature": "usdjpy_close_vs_ma_25",
       "importance": 2.0
     },
@@ -155,6 +151,14 @@
       "importance": 2.0
     },
     {
+      "feature": "jump_ratio_20d",
+      "importance": 2.0
+    },
+    {
+      "feature": "intraday_return",
+      "importance": 1.0
+    },
+    {
       "feature": "high_low_range",
       "importance": 1.0
     },
@@ -164,10 +168,6 @@
     },
     {
       "feature": "close_vs_ma_75",
-      "importance": 1.0
-    },
-    {
-      "feature": "vol_adjusted_momentum_5d",
       "importance": 1.0
     }
   ]

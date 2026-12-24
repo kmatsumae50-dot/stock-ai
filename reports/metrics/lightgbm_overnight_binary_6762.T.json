@@ -1,33 +1,33 @@
 {
   "metrics": {
-    "accuracy": 0.512,
-    "f1": 0.6772486772486772,
-    "auc": 0.4935809426229509,
+    "accuracy": 0.5136,
+    "f1": 0.678646934460888,
+    "auc": 0.4970691916707657,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5137,
+      "max_p": 0.5138,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5317,
-      "description": "実績ギャップアップ率 53.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.4841,
+      "description": "実績ギャップアップ率 48.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5137,
-      "max_p": 0.5161,
+      "min_p": 0.5138,
+      "max_p": 0.5162,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（弱気）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5161,
-      "max_p": 0.5204,
+      "min_p": 0.5162,
+      "max_p": 0.5206,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.496,
@@ -35,16 +35,16 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5204,
-      "max_p": 0.5243,
+      "min_p": 0.5206,
+      "max_p": 0.524,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（堅調）"
+      "historical_win_rate": 0.584,
+      "description": "実績ギャップアップ率 58.4%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5243,
+      "min_p": 0.524,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -139,11 +139,7 @@
       "importance": 2.0
     },
     {
-      "feature": "afml_fracdiff_zscore_20",
-      "importance": 2.0
-    },
-    {
-      "feature": "ml4at_alpha_06",
+      "feature": "ml4at_alpha_44",
       "importance": 2.0
     },
     {
@@ -155,7 +151,15 @@
       "importance": 2.0
     },
     {
-      "feature": "return_1d",
+      "feature": "intraday_return",
+      "importance": 1.0
+    },
+    {
+      "feature": "close_vs_ma_75",
+      "importance": 1.0
+    },
+    {
+      "feature": "vol_adjusted_momentum_1d",
       "importance": 1.0
     },
     {
@@ -164,10 +168,6 @@
     },
     {
       "feature": "rsi_14",
-      "importance": 1.0
-    },
-    {
-      "feature": "macd",
       "importance": 1.0
     }
   ]

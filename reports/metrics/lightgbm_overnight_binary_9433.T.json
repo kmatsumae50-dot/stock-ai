@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.5408,
-    "f1": 0.6389937106918239,
-    "auc": 0.5598415431605271,
+    "accuracy": 0.544,
+    "f1": 0.6396965865992414,
+    "auc": 0.5521954369349978,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4973,
+      "max_p": 0.4961,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.5079,
@@ -17,30 +17,30 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4975,
-      "max_p": 0.5077,
+      "min_p": 0.4963,
+      "max_p": 0.5074,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.424,
-      "description": "実績ギャップアップ率 42.4%（弱気）"
+      "historical_win_rate": 0.4,
+      "description": "実績ギャップアップ率 40.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5078,
-      "max_p": 0.5192,
+      "min_p": 0.5074,
+      "max_p": 0.5193,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（中立・推移注視）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5194,
-      "max_p": 0.5281,
+      "min_p": 0.5193,
+      "max_p": 0.5282,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（堅調）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（堅調）"
     },
     {
       "quantile": "Q5",
@@ -132,19 +132,15 @@
   "top_features": [
     {
       "feature": "volume_surge_5d",
-      "importance": 11.0
+      "importance": 10.0
     },
     {
       "feature": "nvda_return_1d",
-      "importance": 9.0
+      "importance": 10.0
     },
     {
       "feature": "ml4at_alpha_12",
       "importance": 9.0
-    },
-    {
-      "feature": "macro_nvda_relative_return",
-      "importance": 8.0
     },
     {
       "feature": "chan_variance_ratio_10d",
@@ -160,7 +156,7 @@
     },
     {
       "feature": "sector_relative_strength",
-      "importance": 7.0
+      "importance": 6.0
     },
     {
       "feature": "n225_return_1d",
@@ -168,6 +164,10 @@
     },
     {
       "feature": "byd_return_1d",
+      "importance": 6.0
+    },
+    {
+      "feature": "sox_return_1d",
       "importance": 6.0
     }
   ]
