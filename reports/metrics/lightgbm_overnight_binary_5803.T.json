@@ -2,49 +2,49 @@
   "metrics": {
     "accuracy": 0.4492753623188406,
     "f1": 0.0,
-    "auc": 0.49908822234798467,
+    "auc": 0.4958131589427571,
     "rows": 621
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4832,
+      "max_p": 0.4821,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5714,
-      "description": "実績ギャップアップ率 57.1%（陰線・下落警戒）"
+      "historical_win_rate": 0.6032,
+      "description": "実績ギャップアップ率 60.3%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4832,
-      "max_p": 0.4863,
+      "min_p": 0.4821,
+      "max_p": 0.4862,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（弱気）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4863,
-      "max_p": 0.4885,
+      "min_p": 0.4862,
+      "max_p": 0.4883,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.48,
-      "description": "実績ギャップアップ率 48.0%（中立・推移注視）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4885,
-      "max_p": 0.4918,
+      "min_p": 0.4883,
+      "max_p": 0.4917,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.512,
-      "description": "実績ギャップアップ率 51.2%（堅調）"
+      "historical_win_rate": 0.52,
+      "description": "実績ギャップアップ率 52.0%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4918,
+      "min_p": 0.4917,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -151,12 +151,12 @@
       "importance": 2.0
     },
     {
-      "feature": "abnormal_volume_z_20d",
+      "feature": "continuous_trend_score",
       "importance": 2.0
     },
     {
-      "feature": "close_vs_ma_5",
-      "importance": 1.0
+      "feature": "abnormal_volume_z_20d",
+      "importance": 2.0
     },
     {
       "feature": "vol_adjusted_momentum_1d",

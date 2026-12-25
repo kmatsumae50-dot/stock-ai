@@ -1,55 +1,55 @@
 {
   "metrics": {
     "accuracy": 0.4912,
-    "f1": 0.6418918918918919,
-    "auc": 0.48297643442622945,
+    "f1": 0.6378132118451025,
+    "auc": 0.4947189952260946,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5038,
+      "max_p": 0.5055,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.4365,
-      "description": "実績ギャップアップ率 43.7%（陰線・下落警戒）"
+      "historical_win_rate": 0.3889,
+      "description": "実績ギャップアップ率 38.9%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5038,
-      "max_p": 0.5087,
+      "min_p": 0.5055,
+      "max_p": 0.5093,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（弱気）"
+      "historical_win_rate": 0.576,
+      "description": "実績ギャップアップ率 57.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5087,
-      "max_p": 0.5102,
+      "min_p": 0.5093,
+      "max_p": 0.5104,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.568,
-      "description": "実績ギャップアップ率 56.8%（中立・推移注視）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5102,
-      "max_p": 0.5115,
+      "min_p": 0.5104,
+      "max_p": 0.5113,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5115,
+      "min_p": 0.5113,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.568,
-      "description": "実績ギャップアップ率 56.8%（最高勝率群）"
+      "historical_win_rate": 0.608,
+      "description": "実績ギャップアップ率 60.8%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,6 +131,14 @@
   ],
   "top_features": [
     {
+      "feature": "close_vs_ma_75",
+      "importance": 2.0
+    },
+    {
+      "feature": "volume_surge_5d",
+      "importance": 2.0
+    },
+    {
       "feature": "bb_percent_b",
       "importance": 2.0
     },
@@ -159,15 +167,7 @@
       "importance": 1.0
     },
     {
-      "feature": "close_vs_ma_75",
-      "importance": 1.0
-    },
-    {
-      "feature": "vol_adjusted_momentum_5d",
-      "importance": 1.0
-    },
-    {
-      "feature": "volume_surge_5d",
+      "feature": "close_position",
       "importance": 1.0
     }
   ]

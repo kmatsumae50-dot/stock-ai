@@ -2,32 +2,32 @@
   "metrics": {
     "accuracy": 0.5184,
     "f1": 0.6828240252897787,
-    "auc": 0.4625476805709365,
+    "auc": 0.47213506418932777,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5167,
+      "max_p": 0.5165,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5317,
-      "description": "実績ギャップアップ率 53.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.5079,
+      "description": "実績ギャップアップ率 50.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5167,
-      "max_p": 0.522,
+      "min_p": 0.5165,
+      "max_p": 0.5181,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（弱気）"
+      "historical_win_rate": 0.528,
+      "description": "実績ギャップアップ率 52.8%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.522,
-      "max_p": 0.5234,
+      "min_p": 0.5181,
+      "max_p": 0.5237,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.512,
@@ -35,21 +35,21 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5234,
-      "max_p": 0.5252,
+      "min_p": 0.5237,
+      "max_p": 0.5237,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.488,
-      "description": "実績ギャップアップ率 48.8%（堅調）"
+      "historical_win_rate": 0.536,
+      "description": "実績ギャップアップ率 53.6%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5252,
+      "min_p": 0.5237,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（最高勝率群）"
+      "historical_win_rate": 0.528,
+      "description": "実績ギャップアップ率 52.8%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -131,15 +131,15 @@
   ],
   "top_features": [
     {
-      "feature": "rsi_14",
+      "feature": "intraday_return",
       "importance": 3.0
     },
     {
-      "feature": "intraday_return",
+      "feature": "return_1d",
       "importance": 2.0
     },
     {
-      "feature": "return_1d",
+      "feature": "rsi_14",
       "importance": 2.0
     },
     {
@@ -163,11 +163,11 @@
       "importance": 1.0
     },
     {
-      "feature": "close_vs_ma_25",
+      "feature": "high_low_range",
       "importance": 1.0
     },
     {
-      "feature": "vol_adjusted_momentum_5d",
+      "feature": "close_vs_ma_25",
       "importance": 1.0
     }
   ]
