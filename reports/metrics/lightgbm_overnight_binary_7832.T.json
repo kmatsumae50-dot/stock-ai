@@ -1,24 +1,24 @@
 {
   "metrics": {
-    "accuracy": 0.48083067092651754,
-    "f1": 0.2562929061784897,
-    "auc": 0.4594630461412822,
+    "accuracy": 0.4792332268370607,
+    "f1": 0.2557077625570776,
+    "auc": 0.45775014547793325,
     "rows": 626
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4932,
+      "max_p": 0.4933,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5159,
-      "description": "実績ギャップアップ率 51.6%（陰線・下落警戒）"
+      "historical_win_rate": 0.5079,
+      "description": "実績ギャップアップ率 50.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4932,
-      "max_p": 0.4949,
+      "min_p": 0.4933,
+      "max_p": 0.4951,
       "label": "弱気帯",
       "direction": "down",
       "historical_win_rate": 0.544,
@@ -26,8 +26,8 @@
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4949,
-      "max_p": 0.4994,
+      "min_p": 0.4951,
+      "max_p": 0.4996,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.512,
@@ -35,8 +35,8 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4994,
-      "max_p": 0.503,
+      "min_p": 0.4996,
+      "max_p": 0.5032,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.408,
@@ -44,7 +44,7 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.503,
+      "min_p": 0.5032,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",

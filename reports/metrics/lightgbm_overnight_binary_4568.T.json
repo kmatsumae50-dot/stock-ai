@@ -1,55 +1,55 @@
 {
   "metrics": {
-    "accuracy": 0.5111821086261981,
-    "f1": 0.5459940652818991,
-    "auc": 0.5043995304445464,
+    "accuracy": 0.5143769968051118,
+    "f1": 0.5946666666666667,
+    "auc": 0.5108048792936253,
     "rows": 626
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4945,
+      "max_p": 0.4959,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.4921,
-      "description": "実績ギャップアップ率 49.2%（陰線・下落警戒）"
+      "historical_win_rate": 0.4444,
+      "description": "実績ギャップアップ率 44.4%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4945,
-      "max_p": 0.5,
+      "min_p": 0.4959,
+      "max_p": 0.5002,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.448,
-      "description": "実績ギャップアップ率 44.8%（弱気）"
+      "historical_win_rate": 0.464,
+      "description": "実績ギャップアップ率 46.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5,
-      "max_p": 0.5,
+      "min_p": 0.5002,
+      "max_p": 0.5004,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（中立・推移注視）"
+      "historical_win_rate": 0.528,
+      "description": "実績ギャップアップ率 52.8%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5,
-      "max_p": 0.5045,
+      "min_p": 0.5004,
+      "max_p": 0.5042,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（堅調）"
+      "historical_win_rate": 0.552,
+      "description": "実績ギャップアップ率 55.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5045,
+      "min_p": 0.5042,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.44,
-      "description": "実績ギャップアップ率 44.0%（最高勝率群）"
+      "historical_win_rate": 0.416,
+      "description": "実績ギャップアップ率 41.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,11 +135,11 @@
       "importance": 3.0
     },
     {
-      "feature": "rsi_14",
-      "importance": 3.0
+      "feature": "close_vs_ma_75",
+      "importance": 2.0
     },
     {
-      "feature": "close_vs_ma_75",
+      "feature": "rsi_14",
       "importance": 2.0
     },
     {
@@ -147,11 +147,7 @@
       "importance": 2.0
     },
     {
-      "feature": "sector_relative_return",
-      "importance": 2.0
-    },
-    {
-      "feature": "chan_regime_momentum_score",
+      "feature": "volatility_20",
       "importance": 2.0
     },
     {
@@ -160,6 +156,10 @@
     },
     {
       "feature": "close_vs_ma_5",
+      "importance": 1.0
+    },
+    {
+      "feature": "close_vs_ma_25",
       "importance": 1.0
     },
     {

@@ -2,54 +2,54 @@
   "metrics": {
     "accuracy": 0.4816,
     "f1": 0.12432432432432433,
-    "auc": 0.47992315573770494,
+    "auc": 0.48538694868011145,
     "rows": 625
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4744,
+      "max_p": 0.4733,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.544,
-      "description": "実績ギャップアップ率 54.4%（陰線・下落警戒）"
+      "historical_win_rate": 0.568,
+      "description": "実績ギャップアップ率 56.8%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4744,
-      "max_p": 0.4817,
+      "min_p": 0.4734,
+      "max_p": 0.4813,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.52,
-      "description": "実績ギャップアップ率 52.0%（弱気）"
+      "historical_win_rate": 0.48,
+      "description": "実績ギャップアップ率 48.0%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4819,
-      "max_p": 0.4877,
+      "min_p": 0.4815,
+      "max_p": 0.4872,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.4839,
-      "description": "実績ギャップアップ率 48.4%（中立・推移注視）"
+      "historical_win_rate": 0.5081,
+      "description": "実績ギャップアップ率 50.8%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4877,
-      "max_p": 0.4958,
+      "min_p": 0.4872,
+      "max_p": 0.494,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（堅調）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.4958,
+      "min_p": 0.494,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（最高勝率群）"
+      "historical_win_rate": 0.576,
+      "description": "実績ギャップアップ率 57.6%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -135,7 +135,11 @@
       "importance": 6.0
     },
     {
-      "feature": "volume_change_1d",
+      "feature": "sector_relative_return",
+      "importance": 6.0
+    },
+    {
+      "feature": "sox_return_1d",
       "importance": 6.0
     },
     {
@@ -143,11 +147,7 @@
       "importance": 6.0
     },
     {
-      "feature": "sector_relative_return",
-      "importance": 5.0
-    },
-    {
-      "feature": "byd_return_1d",
+      "feature": "macd_hist",
       "importance": 5.0
     },
     {
@@ -155,7 +155,7 @@
       "importance": 5.0
     },
     {
-      "feature": "return_1d",
+      "feature": "volume_change_1d",
       "importance": 4.0
     },
     {

@@ -2,14 +2,14 @@
   "metrics": {
     "accuracy": 0.4904153354632588,
     "f1": 0.6370875995449374,
-    "auc": 0.4957363153594771,
+    "auc": 0.4953941993464052,
     "rows": 626
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5055,
+      "max_p": 0.5053,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.3889,
@@ -17,8 +17,8 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5055,
-      "max_p": 0.5093,
+      "min_p": 0.5053,
+      "max_p": 0.5091,
       "label": "弱気帯",
       "direction": "down",
       "historical_win_rate": 0.576,
@@ -26,8 +26,8 @@
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5093,
-      "max_p": 0.5104,
+      "min_p": 0.5091,
+      "max_p": 0.5103,
       "label": "中立帯",
       "direction": "neutral",
       "historical_win_rate": 0.536,
@@ -35,8 +35,8 @@
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5104,
-      "max_p": 0.5113,
+      "min_p": 0.5103,
+      "max_p": 0.5112,
       "label": "強気先行帯",
       "direction": "up",
       "historical_win_rate": 0.552,
@@ -44,7 +44,7 @@
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5113,
+      "min_p": 0.5112,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
