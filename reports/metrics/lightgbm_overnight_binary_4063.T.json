@@ -1,50 +1,50 @@
 {
   "metrics": {
-    "accuracy": 0.5175718849840255,
-    "f1": 0.6821052631578948,
-    "auc": 0.50873804267844,
+    "accuracy": 0.5159744408945687,
+    "f1": 0.6807165437302424,
+    "auc": 0.5152959568402661,
     "rows": 626
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.5179,
+      "max_p": 0.518,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
-      "historical_win_rate": 0.5476,
-      "description": "実績ギャップアップ率 54.8%（陰線・下落警戒）"
+      "historical_win_rate": 0.4921,
+      "description": "実績ギャップアップ率 49.2%（陰線・下落警戒）"
     },
     {
       "quantile": "Q2",
-      "min_p": 0.5179,
-      "max_p": 0.5189,
+      "min_p": 0.518,
+      "max_p": 0.519,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（弱気）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.5189,
-      "max_p": 0.5217,
+      "min_p": 0.519,
+      "max_p": 0.522,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.536,
-      "description": "実績ギャップアップ率 53.6%（中立・推移注視）"
+      "historical_win_rate": 0.6,
+      "description": "実績ギャップアップ率 60.0%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.5217,
-      "max_p": 0.5258,
+      "min_p": 0.522,
+      "max_p": 0.526,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（堅調）"
+      "historical_win_rate": 0.512,
+      "description": "実績ギャップアップ率 51.2%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5258,
+      "min_p": 0.526,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
@@ -143,6 +143,10 @@
       "importance": 2.0
     },
     {
+      "feature": "ml4at_alpha_44",
+      "importance": 2.0
+    },
+    {
       "feature": "chan_hurst_20d",
       "importance": 2.0
     },
@@ -164,10 +168,6 @@
     },
     {
       "feature": "volatility_20",
-      "importance": 1.0
-    },
-    {
-      "feature": "intraday_range_ratio",
       "importance": 1.0
     }
   ]

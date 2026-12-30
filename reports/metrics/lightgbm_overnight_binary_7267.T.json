@@ -1,15 +1,15 @@
 {
   "metrics": {
-    "accuracy": 0.4984025559105431,
-    "f1": 0.4075471698113208,
-    "auc": 0.4842231523070641,
+    "accuracy": 0.48881789137380194,
+    "f1": 0.3103448275862069,
+    "auc": 0.4652715394038383,
     "rows": 626
   },
   "quantile_cutoffs": [
     {
       "quantile": "Q1",
       "min_p": 0.0,
-      "max_p": 0.4901,
+      "max_p": 0.4912,
       "label": "ギャップダウン警戒帯",
       "direction": "down",
       "historical_win_rate": 0.4683,
@@ -17,39 +17,39 @@
     },
     {
       "quantile": "Q2",
-      "min_p": 0.4901,
-      "max_p": 0.4938,
+      "min_p": 0.4912,
+      "max_p": 0.4946,
       "label": "弱気帯",
       "direction": "down",
-      "historical_win_rate": 0.504,
-      "description": "実績ギャップアップ率 50.4%（弱気）"
+      "historical_win_rate": 0.416,
+      "description": "実績ギャップアップ率 41.6%（弱気）"
     },
     {
       "quantile": "Q3",
-      "min_p": 0.4938,
-      "max_p": 0.4973,
+      "min_p": 0.4946,
+      "max_p": 0.4976,
       "label": "中立帯",
       "direction": "neutral",
-      "historical_win_rate": 0.472,
-      "description": "実績ギャップアップ率 47.2%（中立・推移注視）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（中立・推移注視）"
     },
     {
       "quantile": "Q4",
-      "min_p": 0.4973,
-      "max_p": 0.5014,
+      "min_p": 0.4976,
+      "max_p": 0.5018,
       "label": "強気先行帯",
       "direction": "up",
-      "historical_win_rate": 0.56,
-      "description": "実績ギャップアップ率 56.0%（堅調）"
+      "historical_win_rate": 0.544,
+      "description": "実績ギャップアップ率 54.4%（堅調）"
     },
     {
       "quantile": "Q5",
-      "min_p": 0.5014,
+      "min_p": 0.5018,
       "max_p": 1.0,
       "label": "強気ギャップアップ帯",
       "direction": "up",
-      "historical_win_rate": 0.552,
-      "description": "実績ギャップアップ率 55.2%（最高勝率群）"
+      "historical_win_rate": 0.584,
+      "description": "実績ギャップアップ率 58.4%（最高勝率群）"
     }
   ],
   "feature_columns": [
@@ -139,6 +139,10 @@
       "importance": 3.0
     },
     {
+      "feature": "return_1d",
+      "importance": 2.0
+    },
+    {
       "feature": "volume_surge_5d",
       "importance": 2.0
     },
@@ -159,15 +163,11 @@
       "importance": 2.0
     },
     {
-      "feature": "abnormal_volume_z_20d",
-      "importance": 2.0
-    },
-    {
-      "feature": "close_location_value",
+      "feature": "intraday_return",
       "importance": 1.0
     },
     {
-      "feature": "intraday_return",
+      "feature": "close_position",
       "importance": 1.0
     }
   ]
